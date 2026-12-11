@@ -4,164 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Somas &amp; Expoentes | Engenharia e Construção em Vila do Conde</title>
-<meta name="description" content="Somas &amp; Expoentes – Engenharia e Construção. Obras públicas e particulares, construção de moradias e reabilitação em Vila do Conde e arredores. Alvará 105672-PUB.">
+<meta name="description" content="Construção de raiz chave na mão, reabilitação urbana, remodelações e coberturas em Vila do Conde. Obras públicas e particulares · Alvará 105672-PUB.">
 <meta property="og:title" content="Somas &amp; Expoentes – Engenharia e Construção">
 <meta property="og:description" content="Construímos confiança. Damos forma ao futuro. Obras públicas e particulares · Alvará 105672-PUB.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="img/piscina-1.jpg">
+<link rel="icon" href="img/logo.png">
 <style>
   :root{
-    --ink:#1c2430; --ink-2:#4a5566; --line:#e3e6ea; --bg:#ffffff; --bg-2:#f4f5f7;
-    --accent:#c8892b; --accent-dark:#a06c1d; --dark:#141a22;
+    --brand:#0073a0; --brand-dark:#005578; --brand-soft:#e6f2f7;
+    --ink:#16232d; --ink-2:#4a5866; --line:#e2e7eb; --bg:#fff; --bg-2:#f4f7f9; --dark:#0d2633;
     --radius:10px; --max:1160px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
   body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
   img{max-width:100%;display:block}
   a{color:inherit}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-  .ph{background:#fff4dc;border:1px dashed var(--accent);border-radius:4px;padding:0 4px;font-style:normal}
+  .ph{background:#fff4dc;border:1px dashed #d39b2a;border-radius:4px;padding:0 4px}
 
-  /* Header */
-  header{position:sticky;top:0;z-index:50;background:rgba(20,26,34,.97);color:#fff;backdrop-filter:blur(6px)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.04em}
-  .logo{width:40px;height:40px;border:2px solid var(--accent);border-radius:6px;display:grid;place-items:center;font-size:15px;color:var(--accent)}
-  .logo sup{font-size:10px;vertical-align:top;line-height:1}
-  .brand small{display:block;font-weight:400;font-size:11px;letter-spacing:.18em;opacity:.7}
-  .menu{display:flex;gap:28px;list-style:none}
-  .menu a{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.08em;opacity:.85}
-  .menu a:hover{opacity:1;color:var(--accent)}
-  .menu .cta-nav{background:var(--accent);color:#fff;padding:8px 16px;border-radius:6px;opacity:1}
-  .menu .cta-nav:hover{background:var(--accent-dark);color:#fff}
-  .burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand img{height:50px;width:auto}
+  .menu{display:flex;gap:26px;list-style:none;align-items:center}
+  .menu a{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.08em;color:var(--ink)}
+  .menu a:hover{color:var(--brand)}
+  .menu .cta-nav{background:var(--brand);color:#fff;padding:9px 16px;border-radius:6px}
+  .menu .cta-nav:hover{background:var(--brand-dark);color:#fff}
+  .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
 
-  /* Hero */
-  .hero{position:relative;color:#fff;background:
-      linear-gradient(110deg,rgba(20,26,34,.94) 0%,rgba(20,26,34,.75) 55%,rgba(20,26,34,.35) 100%),
-      repeating-linear-gradient(90deg,#2a3340 0 2px,transparent 2px 80px),
-      repeating-linear-gradient(0deg,#2a3340 0 2px,transparent 2px 80px),#1f2833;
-    padding:120px 0 110px}
-  .hero h1{font-size:clamp(34px,5.4vw,62px);line-height:1.08;letter-spacing:.01em;max-width:780px;text-transform:uppercase}
-  .hero h1 span{color:var(--accent)}
-  .hero p.lead{margin-top:22px;font-size:20px;max-width:620px;opacity:.9}
-  .badge{display:inline-block;margin-bottom:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:30px}
+  .hero{position:relative;color:#fff;min-height:620px;display:flex;align-items:center;
+    background:linear-gradient(100deg,rgba(9,30,42,.92) 0%,rgba(9,30,42,.72) 48%,rgba(9,30,42,.15) 100%),url(img/piscina-1.jpg) center/cover no-repeat}
+  .hero h1{font-size:clamp(34px,5.2vw,60px);line-height:1.08;max-width:760px;text-transform:uppercase}
+  .hero h1 span{color:#5cc3ea}
+  .hero p.lead{margin-top:22px;font-size:19px;max-width:600px;opacity:.92}
+  .badge{display:inline-block;margin-bottom:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:6px 12px;border-radius:30px;background:rgba(0,0,0,.15)}
   .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
   .btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:8px;font-size:16px;transition:.2s}
-  .btn-primary{background:var(--accent);color:#fff}
-  .btn-primary:hover{background:var(--accent-dark)}
-  .btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
-  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-dark)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
 
-  /* Sections */
   section{padding:90px 0}
   section.alt{background:var(--bg-2)}
-  .eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-  h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;text-transform:uppercase;letter-spacing:.01em}
-  .intro{color:var(--ink-2);max-width:720px;margin-bottom:46px}
+  .eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+  h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;text-transform:uppercase}
+  .intro{color:var(--ink-2);max-width:740px;margin-bottom:46px}
 
-  /* About */
   .about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
   .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-  .stat b{display:block;font-size:30px;color:var(--accent)}
+  .stat b{display:block;font-size:26px;color:var(--brand);line-height:1.2;margin-bottom:4px}
   .stat span{color:var(--ink-2);font-size:15px}
 
-  /* Cards */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
-  .card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,26,34,.08)}
-  .photo{aspect-ratio:4/3;background:linear-gradient(135deg,#d9dde3,#b9c0ca);display:grid;place-items:center;color:#5b6573;font-size:14px;position:relative}
-  .photo .tag{position:absolute;top:14px;left:14px;background:var(--dark);color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:4px}
-  .photo .tag.live{background:var(--accent)}
-  .card-body{padding:22px 24px 26px;flex:1;display:flex;flex-direction:column}
-  .card h3{font-size:20px;margin-bottom:6px}
-  .meta{font-size:14px;color:var(--ink-2);margin-bottom:12px}
-  .card p{color:var(--ink-2);font-size:15.5px;flex:1}
-  .card .more{margin-top:16px;font-weight:600;color:var(--accent-dark);text-decoration:none;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
-  .progress{height:6px;background:var(--line);border-radius:4px;margin-top:14px;overflow:hidden}
-  .progress i{display:block;height:100%;background:var(--accent)}
+  .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;border-top:4px solid var(--brand)}
+  .service h3{font-size:19px;margin-bottom:8px}
+  .service p{color:var(--ink-2);font-size:15.5px;margin-bottom:12px}
+  .service ul{list-style:none;display:grid;gap:6px;font-size:15px}
+  .service li{padding-left:22px;position:relative}
+  .service li:before{content:"";position:absolute;left:4px;top:10px;width:8px;height:8px;background:var(--brand);border-radius:2px}
 
-  /* Services */
-  .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
-  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-  .service .ico{width:48px;height:48px;border-radius:10px;background:#fbf1e1;color:var(--accent-dark);display:grid;place-items:center;font-size:24px;margin-bottom:16px}
-  .service h3{font-size:18px;margin-bottom:8px}
-  .service p{color:var(--ink-2);font-size:15.5px}
+  .projects{display:grid;gap:34px}
+  .project{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-columns:1.05fr 1fr}
+  .project:nth-child(even) .gallery{order:2}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:4px;background:#dfe5ea}
+  .gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;cursor:zoom-in}
+  .gallery img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+  .gallery img:nth-child(2):last-child{grid-column:1/-1;aspect-ratio:16/9}
+  .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
+  .pbody{padding:30px 32px 32px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:var(--brand-soft);color:var(--brand-dark)}
+  .tag.live{background:#fff1d6;color:#8a5a00}
+  .tag.done{background:#e4f4e8;color:#1f6b35}
+  .project h3{font-size:23px;line-height:1.25;margin-bottom:10px}
+  .project p{color:var(--ink-2);font-size:15.5px;margin-bottom:14px}
+  .phase{font-size:14.5px;background:var(--bg-2);border-left:3px solid var(--brand);padding:10px 14px;border-radius:4px;margin-bottom:14px}
+  details{border-top:1px solid var(--line);padding-top:12px}
+  summary{cursor:pointer;font-weight:600;color:var(--brand-dark);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+  details ul{margin:12px 0 4px 18px;color:var(--ink-2);font-size:15px;display:grid;gap:3px}
+  details h4{font-size:14px;margin:12px 0 2px;color:var(--ink)}
+  .quote{font-style:italic;color:var(--brand-dark);font-weight:600;margin-top:10px}
 
-  /* CTA band */
   .band{background:var(--dark);color:#fff;padding:64px 0}
   .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
   .band h2{margin:0;font-size:clamp(24px,2.8vw,34px)}
 
-  /* Contacts */
   .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
-  .clist{list-style:none;display:grid;gap:18px}
+  .clist{list-style:none;display:grid;gap:20px}
   .clist li{display:flex;gap:16px;align-items:flex-start}
-  .clist .ico{flex:0 0 44px;height:44px;border-radius:10px;background:#fbf1e1;color:var(--accent-dark);display:grid;place-items:center;font-size:20px}
-  .clist b{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+  .clist .ico{flex:0 0 44px;height:44px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:20px}
+  .clist b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
   .clist a{text-decoration:none;font-weight:600;font-size:18px}
-  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:340px;background:#e9ecef}
-  .map iframe{width:100%;height:100%;min-height:340px;border:0}
+  .clist small{color:var(--ink-2)}
+  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e9ecef}
+  .map iframe{width:100%;height:100%;min-height:360px;border:0}
 
-  footer{background:#0f141b;color:#aeb6c2;padding:48px 0 28px;font-size:15px}
-  .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+  footer{background:#081a24;color:#a9b8c3;padding:50px 0 28px;font-size:15px}
+  .fgrid{display:grid;grid-template-columns:2fr 1fr 1.2fr;gap:32px}
   footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
   footer ul{list-style:none;display:grid;gap:6px}
   footer a{text-decoration:none}
-  footer a:hover{color:var(--accent)}
-  .legal{border-top:1px solid #222b36;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a:hover{color:#5cc3ea}
+  .legal{border-top:1px solid #1c3341;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
-  /* Mobile */
+  .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:94vw;max-height:90vh;border-radius:6px}
+
   @media (max-width:900px){
-    .about,.contact,.fgrid{grid-template-columns:1fr}
+    .about,.contact,.fgrid,.project{grid-template-columns:1fr}
+    .project:nth-child(even) .gallery{order:0}
     .burger{display:block}
-    .menu{position:absolute;top:68px;left:0;right:0;background:var(--dark);flex-direction:column;gap:0;padding:8px 24px 20px;display:none}
+    .menu{position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 20px;display:none}
     .menu.open{display:flex}
-    .menu li a{display:block;padding:14px 0;border-bottom:1px solid #26303c}
+    .menu li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
     .menu .cta-nav{text-align:center;margin-top:14px;border:0}
     section{padding:64px 0}
-    .hero{padding:80px 0 76px}
-    .grid{grid-template-columns:1fr}
+    .hero{min-height:540px}
+    .pbody{padding:24px}
   }
   .callbar{display:none}
   @media (max-width:600px){
+    .brand img{height:42px}
+    .stat b{font-size:19px}
+    .stat{padding:18px}
     .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
-    .callbar a{flex:1;text-align:center;padding:15px 0;font-weight:700;text-decoration:none;color:#fff;background:var(--accent)}
+    .callbar a{flex:1;text-align:center;padding:15px 0;font-weight:700;text-decoration:none;color:#fff;background:var(--brand)}
     .callbar a+a{background:var(--dark)}
     body{padding-bottom:54px}
   }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"GeneralContractor","name":"Somas & Expoentes, Construção e Engenharia Unipessoal, Lda.","telephone":"+351919894495","url":"https://www.somasexpoentes.pt","taxID":"517124246","address":{"@type":"PostalAddress","streetAddress":"Rua da Lagoa, n.º 122, Sala A","postalCode":"4485-378","addressLocality":"Macieira da Maia, Vila do Conde","addressCountry":"PT"},"areaServed":"Vila do Conde"}
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"Somas & Expoentes, Construção e Engenharia Unipessoal, Lda.","telephone":"+351919894495","email":"somasexpoentes@gmail.com","url":"https://www.somasexpoentes.pt","logo":"https://www.somasexpoentes.pt/img/logo.png","taxID":"517124246","address":{"@type":"PostalAddress","streetAddress":"Rua da Lagoa, n.º 122, Sala A","postalCode":"4485-378","addressLocality":"Macieira da Maia, Vila do Conde","addressCountry":"PT"},"areaServed":"Vila do Conde"}
 </script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio" aria-label="Somas &amp; Expoentes – Página inicial">
-      <span class="logo" aria-hidden="true">S<sup>E</sup></span>
-      <span>SOMAS &amp; EXPOENTES<small>ENGENHARIA E CONSTRUÇÃO</small></span>
-    </a>
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt="Somas &amp; Expoentes – Engenharia e Construção" width="300" height="97"></a>
     <button class="burger" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('open')">&#9776;</button>
     <ul class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
       <li><a href="#inicio">INÍCIO</a></li>
+      <li><a href="#servicos">SERVIÇOS</a></li>
       <li><a href="#obras">OBRAS EM CURSO</a></li>
       <li><a href="#portefolio">PORTEFÓLIO</a></li>
-      <li><a href="#servicos">SERVIÇOS</a></li>
       <li><a class="cta-nav" href="#contactos">CONTACTOS</a></li>
     </ul>
   </div>
 </header>
 
 <main>
-<!-- INÍCIO -->
 <div class="hero" id="inicio">
   <div class="wrap">
     <span class="badge">Obras públicas e particulares · Alvará 105672-PUB</span>
     <h1>Construímos confiança.<br><span>Damos forma ao futuro.</span></h1>
-    <p class="lead">Somas &amp; Expoentes – Engenharia e Construção. Construção de moradias, reabilitação de edifícios e obras públicas em Vila do Conde e arredores.</p>
+    <p class="lead">Construímos e reabilitamos com rigor técnico, transparência e compromisso com prazos. Da construção de raiz em regime chave na mão à remodelação de moradias e apartamentos, acompanhamos cada obra do primeiro orçamento à entrega das chaves.</p>
     <div class="btns">
       <a class="btn btn-primary" href="#contactos">Pedir orçamento</a>
       <a class="btn btn-ghost" href="#portefolio">Ver portefólio</a>
@@ -169,136 +171,189 @@
   </div>
 </div>
 
-<!-- QUEM SOMOS -->
 <section id="sobre">
   <div class="wrap about">
     <div>
       <span class="eyebrow">Quem somos</span>
-      <h2>Engenharia rigorosa, obra bem feita</h2>
-      <p class="intro" style="margin-bottom:0">A Somas &amp; Expoentes é uma empresa de engenharia e construção sediada em Macieira da Maia, Vila do Conde, com alvará para obras públicas e particulares. Acompanhamos cada projeto do primeiro orçamento à entrega da chave, com prazos cumpridos, comunicação clara e uma equipa técnica presente em obra. Da moradia nova à reabilitação de um apartamento ou de uma cobertura, tratamos cada obra como se fosse nossa.</p>
+      <h2>Somas &amp; Expoentes – Engenharia e Construção</h2>
+      <p class="intro" style="margin-bottom:0">Somos uma empresa de engenharia e construção sediada em Macieira da Maia, Vila do Conde, com alvará para obras públicas e particulares. As nossas equipas executam cada obra da estrutura aos acabamentos, com acompanhamento técnico diário, controlo de custos e atenção ao detalhe.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b>105672</b><span>Alvará de obras públicas e particulares</span></div>
-      <div class="stat"><b>9+</b><span>Obras concluídas e em curso apresentadas</span></div>
-      <div class="stat"><b class="ph">[XX]</b><span>Anos de experiência</span></div>
-      <div class="stat"><b>Local</b><span>Vila do Conde e arredores</span></div>
+      <div class="stat"><b>105672-PUB</b><span>Alvará de obras públicas e particulares</span></div>
+      <div class="stat"><b>Chave na mão</b><span>Do projeto à entrega das chaves</span></div>
+      <div class="stat"><b>Equipas próprias</b><span>Da estrutura aos acabamentos</span></div>
+      <div class="stat"><b>Vila do Conde</b><span>E concelhos vizinhos</span></div>
     </div>
   </div>
 </section>
 
-<!-- OBRAS EM CURSO -->
-<section id="obras" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Progresso de obra</span>
-    <h2>Obras em curso</h2>
-    <p class="intro">Acompanhe o andamento das obras que temos neste momento em execução.</p>
-    <div class="grid">
-      <article class="card">
-        <div class="photo" role="img" aria-label="Fotografia da obra do Clube Fluvial Vilacondense"><span class="tag live">Em curso</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Clube Fluvial Vilacondense</h3>
-          <div class="meta">Vila do Conde · Equipamento desportivo</div>
-          <p><span class="ph">[2 a 3 linhas: tipo de intervenção, principais trabalhos, previsão de conclusão.]</span></p>
-          <div class="progress" aria-label="Progresso estimado"><i style="width:60%"></i></div>
-          <a class="more" href="#contactos">Mais informações →</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="photo" role="img" aria-label="Fotografia da moradia unifamiliar em Tougues"><span class="tag live">Em curso</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Moradia Unifamiliar Tougues</h3>
-          <div class="meta">Tougues, Vila do Conde · Construção nova</div>
-          <p><span class="ph">[2 a 3 linhas: área, fase atual, previsão de conclusão.]</span></p>
-          <div class="progress" aria-label="Progresso estimado"><i style="width:40%"></i></div>
-          <a class="more" href="#contactos">Mais informações →</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="photo" role="img" aria-label="Fotografia da moradia unifamiliar em Vilar de Pinheiro"><span class="tag live">Em curso</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Moradia Unifamiliar Vilar de Pinheiro</h3>
-          <div class="meta">Vilar de Pinheiro, Vila do Conde · Construção nova</div>
-          <p><span class="ph">[2 a 3 linhas: área, fase atual, previsão de conclusão.]</span></p>
-          <div class="progress" aria-label="Progresso estimado"><i style="width:25%"></i></div>
-          <a class="more" href="#contactos">Mais informações →</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- PORTEFÓLIO -->
-<section id="portefolio">
-  <div class="wrap">
-    <span class="eyebrow">Obras concluídas</span>
-    <h2>Portefólio</h2>
-    <p class="intro">Algumas das obras que já entregámos aos nossos clientes, da construção nova à reabilitação.</p>
-    <div class="grid">
-      <article class="card">
-        <div class="photo" role="img" aria-label="Moradia unifamiliar concluída em Vila do Conde"><span class="tag">Concluída</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Moradia Unifamiliar Vila do Conde</h3>
-          <div class="meta">Vila do Conde · Construção nova · <span class="ph">[ano]</span></div>
-          <p><span class="ph">[Descrição curta da obra.]</span></p>
-          <a class="more" href="#">Ver galeria de fotos →</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="photo" role="img" aria-label="Reabilitação de cobertura em Vila do Conde"><span class="tag">Concluída</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Reabilitação Cobertura Vila do Conde</h3>
-          <div class="meta">Vila do Conde · Reabilitação · <span class="ph">[ano]</span></div>
-          <p><span class="ph">[Descrição curta da obra.]</span></p>
-          <a class="more" href="#">Ver galeria de fotos →</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="photo" role="img" aria-label="Reabilitação de apartamento em Vila do Conde"><span class="tag">Concluída</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Reabilitação Apartamento Vila do Conde</h3>
-          <div class="meta">Vila do Conde · Reabilitação · <span class="ph">[ano]</span></div>
-          <p><span class="ph">[Descrição curta da obra.]</span></p>
-          <a class="more" href="#">Ver galeria de fotos →</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="photo" role="img" aria-label="Moradia unifamiliar concluída no Mindelo"><span class="tag">Concluída</span>Fotografia da obra</div>
-        <div class="card-body">
-          <h3>Moradia Unifamiliar Mindelo</h3>
-          <div class="meta">Mindelo, Vila do Conde · Construção nova · <span class="ph">[ano]</span></div>
-          <p><span class="ph">[Descrição curta da obra.]</span></p>
-          <a class="more" href="#">Ver galeria de fotos →</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- SERVIÇOS -->
 <section id="servicos" class="alt">
   <div class="wrap">
     <span class="eyebrow">O que fazemos</span>
     <h2>Serviços</h2>
-    <p class="intro">Soluções completas de engenharia e construção, para clientes particulares, empresas e entidades públicas.</p>
+    <p class="intro">Soluções completas de engenharia e construção para clientes particulares, empresas e entidades públicas.</p>
     <div class="services">
-      <div class="service"><div class="ico" aria-hidden="true">⌂</div><h3>Construção de moradias</h3><p>Moradias unifamiliares chave na mão, desde as fundações aos acabamentos, com acompanhamento técnico permanente.</p></div>
-      <div class="service"><div class="ico" aria-hidden="true">↻</div><h3>Reabilitação de edifícios</h3><p>Recuperação de habitações e edifícios antigos, com respeito pela construção original e melhoria do conforto e da eficiência.</p></div>
-      <div class="service"><div class="ico" aria-hidden="true">△</div><h3>Coberturas</h3><p>Reabilitação, impermeabilização e isolamento de coberturas, para acabar com infiltrações e perdas de calor.</p></div>
-      <div class="service"><div class="ico" aria-hidden="true">▦</div><h3>Remodelação de interiores</h3><p>Remodelação de apartamentos, cozinhas e casas de banho, com um único interlocutor do início ao fim.</p></div>
-      <div class="service"><div class="ico" aria-hidden="true">⚑</div><h3>Obras públicas</h3><p>Execução de empreitadas públicas ao abrigo do nosso alvará 105672-PUB, com rigor técnico e cumprimento de prazos.</p></div>
-      <div class="service"><div class="ico" aria-hidden="true">✎</div><h3>Engenharia e orçamentação</h3><p>Apoio técnico, medições e orçamentos detalhados, para que saiba desde o início quanto vai custar a sua obra.</p></div>
+      <div class="service"><h3>Construção de Edifícios</h3><p>Executamos empreitadas de construção de raiz em regime chave na mão, com rigor técnico, controlo de custos e acabamentos de excelência.</p>
+        <ul><li>Moradias e edifícios residenciais</li><li>Pavilhões industriais e comerciais</li><li>Gestão integral da obra, do projeto à entrega</li></ul></div>
+      <div class="service"><h3>Reabilitação Urbana</h3><p>Devolvemos vida a edifícios antigos, respeitando a sua identidade e adaptando-os às exigências atuais de conforto, eficiência e segurança.</p>
+        <ul><li>Recuperação de fachadas</li><li>Reforço estrutural especializado</li><li>Melhoria do isolamento térmico e acústico</li><li>Adequação às normas de segurança em vigor</li></ul></div>
+      <div class="service"><h3>Remodelação de Interiores e Exteriores</h3><p>Transformamos apartamentos e moradias à medida de quem lá vive, com soluções práticas, duradouras e bem acabadas.</p>
+        <ul><li>Cozinhas e casas de banho</li><li>Pavimentos, revestimentos e pinturas</li><li>Arranjos exteriores e muros</li></ul></div>
+      <div class="service"><h3>Coberturas</h3><p>Intervimos em coberturas novas e existentes, garantindo estanquidade, isolamento e durabilidade.</p>
+        <ul><li>Reparação e substituição de telhados</li><li>Impermeabilização de coberturas planas</li><li>Isolamento térmico de coberturas</li></ul></div>
+      <div class="service"><h3>Soluções Integradas</h3><p>Acompanhamento técnico completo, garantindo a compatibilização entre especialidades e o cumprimento de prazos e orçamento.</p>
+        <ul><li>Coordenação de especialidades</li><li>Consultoria técnica e fiscalização de obra</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="obras">
+  <div class="wrap">
+    <span class="eyebrow">Progresso de obra</span>
+    <h2>Obras em curso</h2>
+    <p class="intro">Acompanhe as obras que temos atualmente em execução. Em cada uma, garantimos acompanhamento técnico diário, cumprimento de prazos e atenção ao detalhe.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="gallery"><div class="noimg">Fotografias da obra em breve</div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">Em execução</span><span class="tag">Obra pública</span><span class="tag">Vila do Conde</span></div>
+          <h3>Posto Náutico – Clube Fluvial Vilacondense</h3>
+          <p>Construção do novo Posto Náutico do Clube Fluvial Vilacondense, junto ao rio Ave. É uma obra pública com forte ligação à comunidade e ao desporto náutico de Vila do Conde, executada com rigor técnico, controlo de qualidade em todas as fases e cumprimento das exigências da contratação pública.</p>
+          <div class="phase"><b>Fase atual:</b> Fundações · Última atualização: outubro 2026<br><b>Próximas etapas:</b> betonagem das fundações e execução da estrutura.</div>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Obra pública</li><li>Dono de obra: Clube Fluvial Vilacondense</li></ul>
+            <h4>Trabalhos executados até à data</h4>
+            <ul><li>Preparação e montagem do estaleiro</li><li>Movimento de terras</li><li>Betão de limpeza</li><li>Colocação de armaduras nos lintéis de fundação</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="img/tougues-1.jpg" alt="Fundações e pilares da moradia em Tougues" loading="lazy">
+          <img src="img/tougues-2.jpg" alt="Estrutura em betão armado e paredes em bloco térmico, Tougues" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">Em execução</span><span class="tag">Cliente particular</span><span class="tag">Vila do Conde</span></div>
+          <h3>Moradia Unifamiliar – Tougues</h3>
+          <p>Construção de raiz de uma moradia unifamiliar, executada integralmente pelas nossas equipas. A obra junta a solidez de uma estrutura em betão armado a soluções de isolamento térmico que garantem conforto e eficiência energética para muitos anos.</p>
+          <div class="phase"><b>Fase atual:</b> <span class="ph">[preencher]</span> · Última atualização: outubro 2026</div>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Construção nova – moradia unifamiliar</li><li>Cliente: Particular</li></ul>
+            <h4>Trabalhos em execução</h4>
+            <ul><li>Estrutura em betão armado</li><li>Paredes exteriores em bloco térmico</li><li>Paredes interiores em alvenaria</li><li>Reboco estanhado nas paredes interiores</li><li>Sistema ETICS (isolamento térmico pelo exterior) nas fachadas</li><li>Fornecimento e aplicação de cerâmicos</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="img/vilar-1.jpg" alt="Moradia em construção em Vilar de Pinheiro, vista da rua" loading="lazy">
+          <img src="img/vilar-2.jpg" alt="Interior da moradia de Vilar de Pinheiro com paredes divisórias" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">Em execução</span><span class="tag">Cliente particular</span><span class="tag">Vila do Conde</span></div>
+          <h3>Moradia – Vilar de Pinheiro</h3>
+          <p>Moradia em fase de acabamentos, a etapa em que o rigor de execução se vê em cada pormenor. Acompanhamos todas as frentes de trabalho, do isolamento da fachada aos muros exteriores, até à entrega das chaves.</p>
+          <div class="phase"><b>Fase atual:</b> Acabamentos · Última atualização: outubro 2026</div>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Construção nova – moradia</li><li>Cliente: Particular</li></ul>
+            <h4>Trabalhos em execução</h4>
+            <ul><li>Betonilhas interiores</li><li>Massames exteriores</li><li>Sistema ETICS na fachada</li><li>Rebocos interiores e estanhados</li><li>Paredes divisórias interiores</li><li>Muros exteriores</li></ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="portefolio" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Obras concluídas</span>
+    <h2>Portefólio</h2>
+    <p class="intro">Conheça algumas das obras que já concluímos. Cada projeto reflete o nosso compromisso com a qualidade de execução e a satisfação de quem confia em nós.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="gallery">
+          <img src="img/piscina-2.jpg" alt="Moradia com piscina em Vila do Conde, ao entardecer" loading="lazy">
+          <img src="img/piscina-3.jpg" alt="Fachada posterior e jardim da moradia com piscina" loading="lazy">
+          <img src="img/piscina-4.jpg" alt="Moradia com piscina – vista do jardim" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Chave na mão</span><span class="tag">Vila do Conde</span></div>
+          <h3>Moradia com Piscina – Vila do Conde</h3>
+          <p>Uma moradia pensada para o futuro. Construída em regime chave na mão, junta acabamentos de luxo a tecnologia de ponta em eficiência energética e automação. O sistema fotovoltaico com baterias alimenta de forma otimizada todos os consumos da casa (climatização, águas quentes, piscina e iluminação), e tudo é gerido por domótica integrada.</p>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Construção nova – moradia unifamiliar com piscina</li><li>Cliente: Particular</li><li>Regime: Chave na mão</li></ul>
+            <h4>Energia e conforto</h4>
+            <ul><li>Painéis fotovoltaicos com inversor híbrido e baterias</li><li>Bomba de calor com recirculação, para água quente imediata em qualquer torneira</li><li>Ventilação mecânica controlada (VMC) de fluxos cruzados</li><li>Climatização por condutas, com difusores integrados no teto</li></ul>
+            <h4>Casa inteligente</h4>
+            <ul><li>Domótica integrada em toda a moradia</li><li>Portões seccionados e iluminação LED das varandas controlados por sistema Shelly</li><li>Gestão inteligente dos consumos energéticos</li></ul>
+            <h4>Piscina automatizada</h4>
+            <ul><li>Cobertura automática em lâminas de PVC</li><li>Aquecimento por bomba de calor Mr. Pure</li><li>Filtração por eletrólise de sal</li><li>Revestimento Rosagres Serena Mix</li></ul>
+            <h4>Acabamentos de luxo</h4>
+            <ul><li>Revestimentos em travertino e cerâmico Calacatta</li><li>Cozinhas em Silestone e granito</li><li>Carpintarias em carvalho e nogueira</li><li>Portas em ferro com trabalho artístico exclusivo</li><li>Parede de fachada em pedra natural</li><li>Caixilharia com corte térmico</li><li>Torneiras Bruma com filtração de água potável</li></ul>
+          </details>
+          <p class="quote">Luxo, conforto e autonomia energética numa só casa.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[fotografias da obra]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Cliente particular</span><span class="tag">Vila do Conde</span></div>
+          <h3>Reabilitação de Cobertura – Vila do Conde</h3>
+          <p>Reabilitação integral de cobertura inclinada e impermeabilização de cobertura plana. O resultado é uma cobertura totalmente estanque, uma vida útil prolongada do edifício e um imóvel valorizado.</p>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Reabilitação de coberturas</li><li>Cliente: Particular</li></ul>
+            <h4>Cobertura inclinada</h4>
+            <ul><li>Demolição do telhado existente</li><li>Fornecimento e aplicação de subtelha, ripado e telha Marselha</li><li>Substituição de cumes, rufos e caleiras</li><li>Aplicação de telhas de vidro novas</li><li>Tratamento das chaminés</li></ul>
+            <h4>Cobertura plana</h4>
+            <ul><li>Picagem do cerâmico existente</li><li>Regularização da base</li><li>Impermeabilização com tela asfáltica com acabamento mineral</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[fotografias da obra]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Cliente particular</span><span class="tag">Vila do Conde</span></div>
+          <h3>Reabilitação de Apartamento – Vila do Conde</h3>
+          <p>Reabilitação integral de um apartamento, pensada para criar espaços mais amplos, modernos e confortáveis. A demolição de paredes abriu o espaço e todas as infraestruturas foram renovadas, entregando ao cliente uma casa praticamente nova.</p>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Reabilitação interior de apartamento</li><li>Cliente: Particular</li></ul>
+            <h4>Trabalhos executados</h4>
+            <ul><li>Demolição de paredes para dar mais amplitude ao apartamento</li><li>Tetos em gesso cartonado</li><li>Sistema elétrico novo e iluminação nova</li><li>Redefinição da rede de gás</li><li>Pré-instalação de ar condicionado</li><li>Pavimento em vinil</li><li>Cozinha nova com bancada em Silestone</li><li>Carpintaria lacada: portas e roupeiros</li><li>Pintura total do interior</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[fotografias da obra]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Cliente particular</span><span class="tag">Mindelo, Vila do Conde</span></div>
+          <h3>Construção com Piscina – Mindelo</h3>
+          <p>Obra de construção com piscina, executada pelas nossas equipas desde a estrutura até aos arranjos exteriores. Juntámos a solidez do betão armado ao isolamento térmico pelo exterior, para garantir conforto e eficiência energética, e requalificámos todo o espaço exterior.</p>
+          <details><summary>Ficha da obra</summary>
+            <ul><li>Tipo de obra: Construção com piscina e arranjos exteriores</li><li>Cliente: Particular</li></ul>
+            <h4>Trabalhos executados</h4>
+            <ul><li>Estrutura em betão armado</li><li>Paredes exteriores em bloco térmico</li><li>Paredes interiores em alvenaria e paredes divisórias</li><li>Sistema ETICS (isolamento térmico pelo exterior)</li><li>Execução da estrutura da piscina</li><li>Pavimentos exteriores</li><li>Retificação dos muros exteriores existentes</li></ul>
+          </details>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <div class="band">
   <div class="wrap">
-    <h2>Tem uma obra em mente?<br><span style="color:var(--accent)">Fale connosco.</span></h2>
-    <a class="btn btn-primary" href="#contactos">Pedir orçamento gratuito</a>
+    <h2>Tem uma obra em mente?<br><span style="color:#5cc3ea">Fale connosco.</span></h2>
+    <a class="btn btn-primary" href="#contactos">Pedir orçamento</a>
   </div>
 </div>
 
-<!-- CONTACTOS -->
 <section id="contactos">
   <div class="wrap">
     <span class="eyebrow">Fale connosco</span>
@@ -306,13 +361,12 @@
     <p class="intro">Peça o seu orçamento ou esclareça qualquer dúvida. Respondemos com a maior brevidade.</p>
     <div class="contact">
       <ul class="clist">
-        <li><span class="ico" aria-hidden="true">☎</span><div><b>Telefone</b><a href="tel:+351919894495">(+351) 919 894 495</a><br><small style="color:var(--ink-2)">Chamada para a rede móvel nacional (Dec.-Lei 59/2021)</small></div></li>
-        <li><span class="ico" aria-hidden="true">✉</span><div><b>Email</b><a href="mailto:geral@exemplo.pt" class="ph">[email da empresa]</a></div></li>
+        <li><span class="ico" aria-hidden="true">☎</span><div><b>Telefone</b><a href="tel:+351919894495">(+351) 919 894 495</a><br><small>Chamada para a rede móvel nacional (Dec.-Lei 59/2021)</small></div></li>
+        <li><span class="ico" aria-hidden="true">✉</span><div><b>Email</b><a href="mailto:somasexpoentes@gmail.com">somasexpoentes@gmail.com</a></div></li>
         <li><span class="ico" aria-hidden="true">⌖</span><div><b>Morada</b>Rua da Lagoa, n.º 122, Sala A<br>4485-378 Macieira da Maia – Vila do Conde</div></li>
-        <li><span class="ico" aria-hidden="true">◷</span><div><b>Horário</b>Segunda a sexta, <span class="ph">[8h00 – 18h00]</span></div></li>
+        <li><span class="ico" aria-hidden="true">§</span><div><b>Empresa</b>Somas &amp; Expoentes, Construção e Engenharia Unipessoal, Lda.<br>NIPC 517 124 246 · Alvará 105672-PUB</div></li>
       </ul>
       <div class="map">
-        <!-- Substituir pelo mapa Google da morada da empresa -->
         <iframe title="Mapa – Rua da Lagoa 122, Macieira da Maia" loading="lazy" src="https://www.google.com/maps?q=Rua+da+Lagoa+122,+4485-378+Macieira+da+Maia,+Vila+do+Conde&output=embed"></iframe>
       </div>
     </div>
@@ -329,11 +383,11 @@
       </div>
       <div>
         <h4>Navegação</h4>
-        <ul><li><a href="#obras">Obras em curso</a></li><li><a href="#portefolio">Portefólio</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#contactos">Contactos</a></li></ul>
+        <ul><li><a href="#servicos">Serviços</a></li><li><a href="#obras">Obras em curso</a></li><li><a href="#portefolio">Portefólio</a></li><li><a href="#contactos">Contactos</a></li></ul>
       </div>
       <div>
         <h4>Contactos</h4>
-        <ul><li><a href="tel:+351919894495">(+351) 919 894 495</a></li><li><a href="mailto:geral@exemplo.pt">[email]</a></li><li><a href="https://www.livroreclamacoes.pt" rel="noopener">Livro de Reclamações</a></li></ul>
+        <ul><li><a href="tel:+351919894495">(+351) 919 894 495</a></li><li><a href="mailto:somasexpoentes@gmail.com">somasexpoentes@gmail.com</a></li><li><a href="https://www.livroreclamacoes.pt" rel="noopener">Livro de Reclamações</a></li></ul>
       </div>
     </div>
     <div class="legal"><span>© <span id="y">2026</span> Somas &amp; Expoentes. Todos os direitos reservados.</span><span>Construímos confiança. Damos forma ao futuro.</span></div>
@@ -341,6 +395,10 @@
 </footer>
 
 <div class="callbar"><a href="tel:+351919894495">☎ Ligar</a><a href="#contactos">Pedir orçamento</a></div>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<div class="lightbox" onclick="this.classList.remove('open')"><img alt=""></div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('.gallery img').forEach(function(i){i.addEventListener('click',function(){var l=document.querySelector('.lightbox');l.querySelector('img').src=i.src;l.querySelector('img').alt=i.alt;l.classList.add('open')})});
+</script>
 </body>
 </html>
