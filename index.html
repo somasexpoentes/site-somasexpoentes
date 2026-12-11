@@ -34,10 +34,13 @@
   .menu .cta-nav:hover{background:var(--brand-dark);color:#fff}
   .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
 
-  .hero{color:#fff;background:var(--dark);padding:70px 0}
-  .hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
-  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-  .hero-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0e131a;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;top:0;right:0;bottom:0;aspect-ratio:4/3;
+    background:linear-gradient(90deg,#0e131a 0%,rgba(14,19,26,.78) 14%,rgba(14,19,26,.25) 32%,rgba(14,19,26,0) 45%),url(img/piscina-1.jpg) center/cover no-repeat}
+  .hero .wrap{position:relative;z-index:1}
+  .hero .wrap{width:100%}
+  .hero .wrap>div{max-width:560px}
+  .hero h1,.hero p.lead{text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;max-width:760px;text-transform:uppercase}
   .hero h1 span{color:#e0a64a}
   .hero p.lead{margin-top:22px;font-size:19px;max-width:600px;opacity:.92}
@@ -126,8 +129,8 @@
     .menu li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
     .menu .cta-nav{text-align:center;margin-top:14px;border:0}
     section{padding:64px 0}
-    .hero .wrap{grid-template-columns:1fr;gap:32px}
-    .hero{padding:48px 0}
+    .hero:after{display:none}
+    .hero{min-height:0;padding:56px 0 64px;background:linear-gradient(180deg,rgba(14,19,26,.55) 0%,rgba(14,19,26,.85) 100%),url(img/piscina-1.jpg) 30% center/cover no-repeat}
     .pbody{padding:24px}
   }
   .callbar{display:none}
@@ -162,7 +165,7 @@
 </header>
 
 <main>
-<div class="hero" id="inicio">
+<div class="hero" id="inicio" role="img" aria-label="Moradia com piscina construída pela Somas &amp; Expoentes em Vila do Conde">
   <div class="wrap">
     <div>
     <span class="badge">Obras públicas e particulares · Alvará 105672-PUB</span>
@@ -173,7 +176,6 @@
       <a class="btn btn-ghost" href="#portefolio">Ver portefólio</a>
     </div>
     </div>
-    <div class="hero-img"><img src="img/piscina-1.jpg" alt="Moradia com piscina construída pela Somas &amp; Expoentes em Vila do Conde" width="1800" height="1350"></div>
   </div>
 </div>
 
