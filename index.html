@@ -12,8 +12,8 @@
 <link rel="icon" href="img/logo.png">
 <style>
   :root{
-    --brand:#0073a0; --brand-dark:#005578; --brand-soft:#e6f2f7;
-    --ink:#16232d; --ink-2:#4a5866; --line:#e2e7eb; --bg:#fff; --bg-2:#f4f7f9; --dark:#0d2633;
+    --brand:#c8892b; --brand-dark:#a06c1d; --brand-soft:#fbf1e1;
+    --ink:#1c2430; --ink-2:#4a5566; --line:#e3e6ea; --bg:#fff; --bg-2:#f4f5f7; --dark:#141a22;
     --radius:10px; --max:1160px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -34,10 +34,12 @@
   .menu .cta-nav:hover{background:var(--brand-dark);color:#fff}
   .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
 
-  .hero{position:relative;color:#fff;min-height:620px;display:flex;align-items:center;
-    background:linear-gradient(100deg,rgba(9,30,42,.92) 0%,rgba(9,30,42,.72) 48%,rgba(9,30,42,.15) 100%),url(img/piscina-1.jpg) center/cover no-repeat}
-  .hero h1{font-size:clamp(34px,5.2vw,60px);line-height:1.08;max-width:760px;text-transform:uppercase}
-  .hero h1 span{color:#5cc3ea}
+  .hero{color:#fff;background:var(--dark);padding:70px 0}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .hero-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;max-width:760px;text-transform:uppercase}
+  .hero h1 span{color:#e0a64a}
   .hero p.lead{margin-top:22px;font-size:19px;max-width:600px;opacity:.92}
   .badge{display:inline-block;margin-bottom:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:6px 12px;border-radius:30px;background:rgba(0,0,0,.15)}
   .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
@@ -77,7 +79,7 @@
   .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
   .pbody{padding:30px 32px 32px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:var(--brand-soft);color:var(--brand-dark)}
+  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:#eef0f3;color:#3c4654}
   .tag.live{background:#fff1d6;color:#8a5a00}
   .tag.done{background:#e4f4e8;color:#1f6b35}
   .project h3{font-size:23px;line-height:1.25;margin-bottom:10px}
@@ -103,13 +105,13 @@
   .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e9ecef}
   .map iframe{width:100%;height:100%;min-height:360px;border:0}
 
-  footer{background:#081a24;color:#a9b8c3;padding:50px 0 28px;font-size:15px}
+  footer{background:#0f141b;color:#aeb6c2;padding:50px 0 28px;font-size:15px}
   .fgrid{display:grid;grid-template-columns:2fr 1fr 1.2fr;gap:32px}
   footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
   footer ul{list-style:none;display:grid;gap:6px}
   footer a{text-decoration:none}
-  footer a:hover{color:#5cc3ea}
-  .legal{border-top:1px solid #1c3341;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a:hover{color:#e0a64a}
+  .legal{border-top:1px solid #222b36;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
   .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
   .lightbox.open{display:flex}
@@ -124,7 +126,8 @@
     .menu li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
     .menu .cta-nav{text-align:center;margin-top:14px;border:0}
     section{padding:64px 0}
-    .hero{min-height:540px}
+    .hero .wrap{grid-template-columns:1fr;gap:32px}
+    .hero{padding:48px 0}
     .pbody{padding:24px}
   }
   .callbar{display:none}
@@ -161,6 +164,7 @@
 <main>
 <div class="hero" id="inicio">
   <div class="wrap">
+    <div>
     <span class="badge">Obras públicas e particulares · Alvará 105672-PUB</span>
     <h1>Construímos confiança.<br><span>Damos forma ao futuro.</span></h1>
     <p class="lead">Construímos e reabilitamos com rigor técnico, transparência e compromisso com prazos. Da construção de raiz em regime chave na mão à remodelação de moradias e apartamentos, acompanhamos cada obra do primeiro orçamento à entrega das chaves.</p>
@@ -168,6 +172,8 @@
       <a class="btn btn-primary" href="#contactos">Pedir orçamento</a>
       <a class="btn btn-ghost" href="#portefolio">Ver portefólio</a>
     </div>
+    </div>
+    <div class="hero-img"><img src="img/piscina-1.jpg" alt="Moradia com piscina construída pela Somas &amp; Expoentes em Vila do Conde" width="1800" height="1350"></div>
   </div>
 </div>
 
@@ -349,7 +355,7 @@
 
 <div class="band">
   <div class="wrap">
-    <h2>Tem uma obra em mente?<br><span style="color:#5cc3ea">Fale connosco.</span></h2>
+    <h2>Tem uma obra em mente?<br><span style="color:#e0a64a">Fale connosco.</span></h2>
     <a class="btn btn-primary" href="#contactos">Pedir orçamento</a>
   </div>
 </div>
