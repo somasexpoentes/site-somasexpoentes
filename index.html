@@ -41,15 +41,10 @@
 
   .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0b2230;position:relative;overflow:hidden}
   .hero:after{content:"";position:absolute;top:0;right:0;bottom:0;aspect-ratio:4/3;
-    background:linear-gradient(0deg,rgba(11,34,48,.85) 0%,rgba(11,34,48,0) 35%),linear-gradient(90deg,#0b2230 0%,rgba(11,34,48,.85) 22%,rgba(11,34,48,.35) 45%,rgba(11,34,48,0) 62%),url(img/banner.jpg) center/cover no-repeat}
+    background:linear-gradient(90deg,#0b2230 0%,rgba(11,34,48,.78) 14%,rgba(11,34,48,.25) 32%,rgba(11,34,48,0) 45%),url(img/banner.jpg) center/cover no-repeat}
   .hero .wrap{position:relative;z-index:1}
-  .hero-logo{width:300px;height:auto;margin-bottom:26px}
-  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
-  .hero-stats .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:var(--radius);padding:20px 22px}
-  .hero-stats .stat b{display:block;font-size:22px;color:#5cc3ea;line-height:1.2;margin-bottom:4px}
-  .hero-stats .stat span{color:rgba(255,255,255,.85);font-size:14.5px}
   .hero .wrap{width:100%}
-  .hero .wrap>div:first-child{max-width:600px}
+  .hero .wrap>div{max-width:560px}
   .hero h1,.hero p.lead{text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;max-width:760px;text-transform:uppercase}
   .hero h1 span{color:#5cc3ea}
@@ -68,10 +63,12 @@
   h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;text-transform:uppercase}
   .intro{color:var(--ink-2);max-width:740px;margin-bottom:46px}
 
-  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
-  .stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-  .stat b{display:block;font-size:26px;color:var(--brand);line-height:1.2;margin-bottom:4px}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about-logo{width:100%;max-width:420px;height:auto;margin-bottom:28px}
+  .about-text{color:var(--ink-2);font-size:18px;line-height:1.7;margin-top:10px;max-width:560px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:18px}
+  .stat{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--radius);padding:24px;box-shadow:0 6px 18px rgba(13,38,51,.05);display:flex;flex-direction:column;justify-content:center}
+  .stat b{display:block;font-size:23px;color:var(--brand);line-height:1.2;margin-bottom:4px}
   .stat span{color:var(--ink-2);font-size:15px}
 
   .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
@@ -141,14 +138,13 @@
     .menu .cta-nav{text-align:center;margin-top:14px;border:0}
     section{padding:64px 0}
     .hero:after{display:none}
-    .hero-stats{grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
-    .hero-logo{width:230px}
     .hero{min-height:0;padding:56px 0 64px;background:linear-gradient(180deg,rgba(11,34,48,.55) 0%,rgba(11,34,48,.85) 100%),url(img/banner.jpg) 30% center/cover no-repeat}
     .pbody{padding:24px}
   }
   .callbar{display:none}
   @media (max-width:600px){
     .brand img{height:42px}
+    .about-logo{max-width:300px}
     .stat b{font-size:19px}
     .stat{padding:18px}
     .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
@@ -182,7 +178,6 @@
 <div class="hero" id="inicio" role="img" aria-label="Moradia com piscina construída pela Somas &amp; Expoentes em Vila do Conde">
   <div class="wrap">
     <div>
-    <img class="hero-logo" src="img/logo-branco.svg" alt="Somas &amp; Expoentes – Engenharia e Construção" width="600" height="160">
     <span class="badge">Obras públicas e particulares · Alvará 105672-PUB</span>
     <h1>Construímos confiança.<br><span>Damos forma ao futuro.</span></h1>
     <p class="lead">Construímos e reabilitamos com rigor técnico, transparência e compromisso com prazos. Da construção de raiz em regime chave na mão à remodelação de moradias e apartamentos, acompanhamos cada obra do primeiro orçamento à entrega das chaves.</p>
@@ -191,14 +186,24 @@
       <a class="btn btn-ghost" href="#portefolio">Ver portefólio</a>
     </div>
     </div>
-    <div class="hero-stats">
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <img class="about-logo" src="img/logo.svg" alt="Somas &amp; Expoentes – Engenharia e Construção" width="420" height="112" loading="lazy">
+      <span class="eyebrow">Quem somos</span>
+      <p class="about-text">Somos uma empresa de engenharia e construção sediada em Macieira da Maia, Vila do Conde, com alvará para obras públicas e particulares. As nossas equipas executam cada obra da estrutura aos acabamentos, com acompanhamento técnico diário, controlo de custos e atenção ao detalhe.</p>
+    </div>
+    <div class="stats">
       <div class="stat"><b>105672-PUB</b><span>Alvará de obras públicas e particulares</span></div>
       <div class="stat"><b>Chave na mão</b><span>Do projeto à entrega das chaves</span></div>
       <div class="stat"><b>Equipas próprias</b><span>Da estrutura aos acabamentos</span></div>
       <div class="stat"><b>Vila do Conde</b><span>E concelhos vizinhos</span></div>
     </div>
   </div>
-</div>
+</section>
 
 <section id="servicos" class="alt">
   <div class="wrap">
