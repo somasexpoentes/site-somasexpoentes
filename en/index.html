@@ -14,8 +14,8 @@
 <link rel="alternate" hreflang="en" href="https://www.somasexpoentes.pt/en/">
 <style>
   :root{
-    --brand:#c8892b; --brand-dark:#a06c1d; --brand-soft:#fbf1e1;
-    --ink:#1c2430; --ink-2:#4a5566; --line:#e3e6ea; --bg:#fff; --bg-2:#f4f5f7; --dark:#141a22;
+    --brand:#0073a0; --brand-dark:#005578; --brand-soft:#e6f2f7;
+    --ink:#16232d; --ink-2:#4a5866; --line:#e2e7eb; --bg:#fff; --bg-2:#f4f7f9; --dark:#0d2633;
     --radius:10px; --max:1160px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -39,15 +39,15 @@
   .lang a.on{color:var(--brand)}
   .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
 
-  .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0e131a;position:relative;overflow:hidden}
+  .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0b2230;position:relative;overflow:hidden}
   .hero:after{content:"";position:absolute;top:0;right:0;bottom:0;aspect-ratio:4/3;
-    background:linear-gradient(90deg,#0e131a 0%,rgba(14,19,26,.78) 14%,rgba(14,19,26,.25) 32%,rgba(14,19,26,0) 45%),url(../img/banner.jpg) center/cover no-repeat}
+    background:linear-gradient(90deg,#0b2230 0%,rgba(11,34,48,.78) 14%,rgba(11,34,48,.25) 32%,rgba(11,34,48,0) 45%),url(../img/banner.jpg) center/cover no-repeat}
   .hero .wrap{position:relative;z-index:1}
   .hero .wrap{width:100%}
   .hero .wrap>div{max-width:560px}
   .hero h1,.hero p.lead{text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;max-width:760px;text-transform:uppercase}
-  .hero h1 span{color:#e0a64a}
+  .hero h1 span{color:#5cc3ea}
   .hero p.lead{margin-top:22px;font-size:19px;max-width:600px;opacity:.92}
   .badge{display:inline-block;margin-bottom:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:6px 12px;border-radius:30px;background:rgba(0,0,0,.15)}
   .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
@@ -84,10 +84,11 @@
   .gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;cursor:zoom-in}
   .gallery img:first-child{grid-column:1/-1;aspect-ratio:16/10}
   .gallery img:nth-child(2):last-child{grid-column:1/-1;aspect-ratio:16/9}
+  .gallery img:only-child{grid-column:1/-1;grid-row:1/-1;height:100%;min-height:300px;aspect-ratio:auto}
   .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
   .pbody{padding:30px 32px 32px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:#eef0f3;color:#3c4654}
+  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:var(--brand-soft);color:var(--brand-dark)}
   .tag.live{background:#fff1d6;color:#8a5a00}
   .tag.done{background:#e4f4e8;color:#1f6b35}
   .project h3{font-size:23px;line-height:1.25;margin-bottom:10px}
@@ -113,13 +114,13 @@
   .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e9ecef}
   .map iframe{width:100%;height:100%;min-height:360px;border:0}
 
-  footer{background:#0f141b;color:#aeb6c2;padding:50px 0 28px;font-size:15px}
+  footer{background:#081a24;color:#a9b8c3;padding:50px 0 28px;font-size:15px}
   .fgrid{display:grid;grid-template-columns:2fr 1fr 1.2fr;gap:32px}
   footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
   footer ul{list-style:none;display:grid;gap:6px}
   footer a{text-decoration:none}
-  footer a:hover{color:#e0a64a}
-  .legal{border-top:1px solid #222b36;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a:hover{color:#5cc3ea}
+  .legal{border-top:1px solid #1c3341;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
   .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
   .lightbox.open{display:flex}
@@ -135,7 +136,7 @@
     .menu .cta-nav{text-align:center;margin-top:14px;border:0}
     section{padding:64px 0}
     .hero:after{display:none}
-    .hero{min-height:0;padding:56px 0 64px;background:linear-gradient(180deg,rgba(14,19,26,.55) 0%,rgba(14,19,26,.85) 100%),url(../img/banner.jpg) 30% center/cover no-repeat}
+    .hero{min-height:0;padding:56px 0 64px;background:linear-gradient(180deg,rgba(11,34,48,.55) 0%,rgba(11,34,48,.85) 100%),url(../img/banner.jpg) 30% center/cover no-repeat}
     .pbody{padding:24px}
   }
   .callbar{display:none}
@@ -363,7 +364,7 @@
 
 <div class="band">
   <div class="wrap">
-    <h2>Planning a project?<br><span style="color:#e0a64a">Let's talk.</span></h2>
+    <h2>Planning a project?<br><span style="color:#5cc3ea">Let's talk.</span></h2>
     <a class="btn btn-primary" href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a>
   </div>
 </div>
