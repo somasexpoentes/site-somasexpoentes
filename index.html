@@ -10,6 +10,8 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/piscina-1.jpg">
 <link rel="icon" href="img/logo.png">
+<link rel="alternate" hreflang="pt-PT" href="https://www.somasexpoentes.pt/">
+<link rel="alternate" hreflang="en" href="https://www.somasexpoentes.pt/en/">
 <style>
   :root{
     --brand:#c8892b; --brand-dark:#a06c1d; --brand-soft:#fbf1e1;
@@ -32,6 +34,9 @@
   .menu a:hover{color:var(--brand)}
   .menu .cta-nav{background:var(--brand);color:#fff;padding:9px 16px;border-radius:6px}
   .menu .cta-nav:hover{background:var(--brand-dark);color:#fff}
+  .lang{display:flex;gap:6px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink-2)}
+  .lang a{padding:2px 4px;border-radius:3px}
+  .lang a.on{color:var(--brand)}
   .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
 
   .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0e131a;position:relative;overflow:hidden}
@@ -160,6 +165,7 @@
       <li><a href="#obras">OBRAS EM CURSO</a></li>
       <li><a href="#portefolio">PORTEFÓLIO</a></li>
       <li><a class="cta-nav" href="#contactos">CONTACTOS</a></li>
+      <li class="lang"><a class="on" href="./" hreflang="pt" aria-current="true">PT</a>|<a href="en/" hreflang="en" lang="en">EN</a></li>
     </ul>
   </div>
 </header>

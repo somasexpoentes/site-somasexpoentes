@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Somas &amp; Expoentes | Engineering and Construction in Vila do Conde, Portugal</title>
+<meta name="description" content="Turnkey new builds, urban rehabilitation, renovations and roofing in Vila do Conde, Portugal. Public and private works · Licence 105672-PUB.">
+<meta property="og:title" content="Somas &amp; Expoentes – Engineering and Construction">
+<meta property="og:description" content="We build trust. We shape the future. Public and private works · Licence 105672-PUB.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../img/piscina-1.jpg">
+<link rel="icon" href="../img/logo.png">
+<link rel="alternate" hreflang="pt-PT" href="https://www.somasexpoentes.pt/">
+<link rel="alternate" hreflang="en" href="https://www.somasexpoentes.pt/en/">
+<style>
+  :root{
+    --brand:#c8892b; --brand-dark:#a06c1d; --brand-soft:#fbf1e1;
+    --ink:#1c2430; --ink-2:#4a5566; --line:#e3e6ea; --bg:#fff; --bg-2:#f4f5f7; --dark:#141a22;
+    --radius:10px; --max:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .ph{background:#fff4dc;border:1px dashed #d39b2a;border-radius:4px;padding:0 4px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand img{height:50px;width:auto}
+  .menu{display:flex;gap:26px;list-style:none;align-items:center}
+  .menu a{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.08em;color:var(--ink)}
+  .menu a:hover{color:var(--brand)}
+  .menu .cta-nav{background:var(--brand);color:#fff;padding:9px 16px;border-radius:6px}
+  .menu .cta-nav:hover{background:var(--brand-dark);color:#fff}
+  .lang{display:flex;gap:6px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--ink-2)}
+  .lang a{padding:2px 4px;border-radius:3px}
+  .lang a.on{color:var(--brand)}
+  .burger{display:none;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer}
+
+  .hero{color:#fff;min-height:680px;display:flex;align-items:center;padding:70px 0;background:#0e131a;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;top:0;right:0;bottom:0;aspect-ratio:4/3;
+    background:linear-gradient(90deg,#0e131a 0%,rgba(14,19,26,.78) 14%,rgba(14,19,26,.25) 32%,rgba(14,19,26,0) 45%),url(../img/piscina-1.jpg) center/cover no-repeat}
+  .hero .wrap{position:relative;z-index:1}
+  .hero .wrap{width:100%}
+  .hero .wrap>div{max-width:560px}
+  .hero h1,.hero p.lead{text-shadow:0 2px 12px rgba(0,0,0,.35)}
+  .hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;max-width:760px;text-transform:uppercase}
+  .hero h1 span{color:#e0a64a}
+  .hero p.lead{margin-top:22px;font-size:19px;max-width:600px;opacity:.92}
+  .badge{display:inline-block;margin-bottom:22px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:6px 12px;border-radius:30px;background:rgba(0,0,0,.15)}
+  .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:8px;font-size:16px;transition:.2s}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-dark)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+  section{padding:90px 0}
+  section.alt{background:var(--bg-2)}
+  .eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+  h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;text-transform:uppercase}
+  .intro{color:var(--ink-2);max-width:740px;margin-bottom:46px}
+
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .stat b{display:block;font-size:26px;color:var(--brand);line-height:1.2;margin-bottom:4px}
+  .stat span{color:var(--ink-2);font-size:15px}
+
+  .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;border-top:4px solid var(--brand)}
+  .service h3{font-size:19px;margin-bottom:8px}
+  .service p{color:var(--ink-2);font-size:15.5px;margin-bottom:12px}
+  .service ul{list-style:none;display:grid;gap:6px;font-size:15px}
+  .service li{padding-left:22px;position:relative}
+  .service li:before{content:"";position:absolute;left:4px;top:10px;width:8px;height:8px;background:var(--brand);border-radius:2px}
+
+  .projects{display:grid;gap:34px}
+  .project{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-columns:1.05fr 1fr}
+  .project:nth-child(even) .gallery{order:2}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:4px;background:#dfe5ea}
+  .gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;cursor:zoom-in}
+  .gallery img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+  .gallery img:nth-child(2):last-child{grid-column:1/-1;aspect-ratio:16/9}
+  .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
+  .pbody{padding:30px 32px 32px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:4px 10px;border-radius:4px;background:#eef0f3;color:#3c4654}
+  .tag.live{background:#fff1d6;color:#8a5a00}
+  .tag.done{background:#e4f4e8;color:#1f6b35}
+  .project h3{font-size:23px;line-height:1.25;margin-bottom:10px}
+  .project p{color:var(--ink-2);font-size:15.5px;margin-bottom:14px}
+  .phase{font-size:14.5px;background:var(--bg-2);border-left:3px solid var(--brand);padding:10px 14px;border-radius:4px;margin-bottom:14px}
+  details{border-top:1px solid var(--line);padding-top:12px}
+  summary{cursor:pointer;font-weight:600;color:var(--brand-dark);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+  details ul{margin:12px 0 4px 18px;color:var(--ink-2);font-size:15px;display:grid;gap:3px}
+  details h4{font-size:14px;margin:12px 0 2px;color:var(--ink)}
+  .quote{font-style:italic;color:var(--brand-dark);font-weight:600;margin-top:10px}
+
+  .band{background:var(--dark);color:#fff;padding:64px 0}
+  .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .band h2{margin:0;font-size:clamp(24px,2.8vw,34px)}
+
+  .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
+  .clist{list-style:none;display:grid;gap:20px}
+  .clist li{display:flex;gap:16px;align-items:flex-start}
+  .clist .ico{flex:0 0 44px;height:44px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:20px}
+  .clist b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+  .clist a{text-decoration:none;font-weight:600;font-size:18px}
+  .clist small{color:var(--ink-2)}
+  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e9ecef}
+  .map iframe{width:100%;height:100%;min-height:360px;border:0}
+
+  footer{background:#0f141b;color:#aeb6c2;padding:50px 0 28px;font-size:15px}
+  .fgrid{display:grid;grid-template-columns:2fr 1fr 1.2fr;gap:32px}
+  footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+  footer ul{list-style:none;display:grid;gap:6px}
+  footer a{text-decoration:none}
+  footer a:hover{color:#e0a64a}
+  .legal{border-top:1px solid #222b36;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:94vw;max-height:90vh;border-radius:6px}
+
+  @media (max-width:900px){
+    .about,.contact,.fgrid,.project{grid-template-columns:1fr}
+    .project:nth-child(even) .gallery{order:0}
+    .burger{display:block}
+    .menu{position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 20px;display:none}
+    .menu.open{display:flex}
+    .menu li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+    .menu .cta-nav{text-align:center;margin-top:14px;border:0}
+    section{padding:64px 0}
+    .hero:after{display:none}
+    .hero{min-height:0;padding:56px 0 64px;background:linear-gradient(180deg,rgba(14,19,26,.55) 0%,rgba(14,19,26,.85) 100%),url(../img/piscina-1.jpg) 30% center/cover no-repeat}
+    .pbody{padding:24px}
+  }
+  .callbar{display:none}
+  @media (max-width:600px){
+    .brand img{height:42px}
+    .stat b{font-size:19px}
+    .stat{padding:18px}
+    .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+    .callbar a{flex:1;text-align:center;padding:15px 0;font-weight:700;text-decoration:none;color:#fff;background:var(--brand)}
+    .callbar a+a{background:#1f9d55}
+    body{padding-bottom:54px}
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"Somas & Expoentes, Construção e Engenharia Unipessoal, Lda.","telephone":"+351919894495","email":"somasexpoentes@gmail.com","url":"https://www.somasexpoentes.pt","logo":"https://www.somasexpoentes.pt/img/logo.png","taxID":"517124246","address":{"@type":"PostalAddress","streetAddress":"Rua da Lagoa, n.º 122, Sala A","postalCode":"4485-378","addressLocality":"Macieira da Maia, Vila do Conde","addressCountry":"PT"},"areaServed":"Vila do Conde"}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><img src="../img/logo.png" alt="Somas &amp; Expoentes – Engineering and Construction" width="300" height="97"></a>
+    <button class="burger" aria-label="Open menu" onclick="document.querySelector('.menu').classList.toggle('open')">&#9776;</button>
+    <ul class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <li><a href="#inicio">HOME</a></li>
+      <li><a href="#servicos">SERVICES</a></li>
+      <li><a href="#obras">ONGOING WORKS</a></li>
+      <li><a href="#portefolio">PORTFOLIO</a></li>
+      <li><a class="cta-nav" href="#contactos">CONTACT</a></li>
+      <li class="lang"><a href="../" hreflang="pt" lang="pt">PT</a>|<a class="on" href="./" hreflang="en" aria-current="true">EN</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio" role="img" aria-label="House with pool built by Somas &amp; Expoentes in Vila do Conde">
+  <div class="wrap">
+    <div>
+    <span class="badge">Public and private works · Licence 105672-PUB</span>
+    <h1>We build trust.<br><span>We shape the future.</span></h1>
+    <p class="lead">We build and refurbish with technical rigour, transparency and a firm commitment to deadlines. From turnkey new builds to the renovation of houses and apartments, we follow every project from the first quote to the handover of the keys.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a>
+      <a class="btn btn-ghost" href="#portefolio">View portfolio</a>
+    </div>
+    </div>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2>Somas &amp; Expoentes – Engineering and Construction</h2>
+      <p class="intro" style="margin-bottom:0">We are an engineering and construction company based in Macieira da Maia, Vila do Conde, licensed for public and private works. Our own teams carry out every project from the structure to the finishes, with daily technical supervision, cost control and attention to detail.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>105672-PUB</b><span>Licence for public and private works</span></div>
+      <div class="stat"><b>Turnkey</b><span>From design to handover</span></div>
+      <div class="stat"><b>In-house teams</b><span>From structure to finishes</span></div>
+      <div class="stat"><b>Vila do Conde</b><span>And neighbouring areas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">What we do</span>
+    <h2>Services</h2>
+    <p class="intro">Complete engineering and construction solutions for private clients, companies and public entities.</p>
+    <div class="services">
+      <div class="service"><h3>Building Construction</h3><p>We deliver turnkey new-build contracts with technical rigour, cost control and high-quality finishes.</p>
+        <ul><li>Houses and residential buildings</li><li>Industrial and commercial buildings</li><li>Full project management, from design to handover</li></ul></div>
+      <div class="service"><h3>Urban Rehabilitation</h3><p>We bring old buildings back to life, respecting their character while adapting them to today's standards of comfort, efficiency and safety.</p>
+        <ul><li>Façade restoration</li><li>Specialised structural reinforcement</li><li>Improved thermal and acoustic insulation</li><li>Compliance with current safety regulations</li></ul></div>
+      <div class="service"><h3>Interior and Exterior Renovation</h3><p>We transform apartments and houses to suit the people who live in them, with practical, durable and well-finished solutions.</p>
+        <ul><li>Kitchens and bathrooms</li><li>Flooring, wall finishes and painting</li><li>Landscaping and boundary walls</li></ul></div>
+      <div class="service"><h3>Roofing</h3><p>We work on new and existing roofs, ensuring watertightness, insulation and durability.</p>
+        <ul><li>Roof repair and replacement</li><li>Flat roof waterproofing</li><li>Roof thermal insulation</li></ul></div>
+      <div class="service"><h3>Integrated Solutions</h3><p>Complete technical support, coordinating all disciplines and keeping the project on time and on budget.</p>
+        <ul><li>Coordination of engineering disciplines</li><li>Technical consultancy and site supervision</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="obras">
+  <div class="wrap">
+    <span class="eyebrow">Work in progress</span>
+    <h2>Ongoing works</h2>
+    <p class="intro">Follow the projects we are currently building. On each one we provide daily technical supervision, meet our deadlines and pay attention to every detail.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="gallery"><img src="../img/fluvial-1.jpg" alt="Clube Fluvial Vilacondense nautical centre under construction, December 2026" loading="lazy"></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">In progress</span><span class="tag">Public works</span><span class="tag">Vila do Conde</span></div>
+          <h3>Nautical Centre – Clube Fluvial Vilacondense</h3>
+          <p>Construction of the new nautical centre for Clube Fluvial Vilacondense, on the banks of the river Ave. A public project with strong ties to the community and to water sports in Vila do Conde, carried out with technical rigour, quality control at every stage and full compliance with public procurement requirements.</p>
+          <div class="phase"><b>Current stage:</b> Structure and masonry · Last update: December 2026</div>
+          <details><summary>Project details</summary>
+            <ul><li>Type: Public works</li><li>Client: Clube Fluvial Vilacondense</li></ul>
+            <h4>Work completed to date</h4>
+            <ul><li>Site preparation and set-up</li><li>Earthworks</li><li>Blinding concrete</li><li>Reinforcement of foundation beams</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="../img/tougues-1.jpg" alt="Foundations and columns of the house in Tougues" loading="lazy">
+          <img src="../img/tougues-2.jpg" alt="Reinforced concrete structure and thermal block walls, Tougues" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">In progress</span><span class="tag">Private client</span><span class="tag">Vila do Conde</span></div>
+          <h3>Detached House – Tougues</h3>
+          <p>A new detached house built entirely by our own teams. It combines a solid reinforced concrete structure with thermal insulation solutions that ensure comfort and energy efficiency for many years.</p>
+          <div class="phase"><b>Current stage:</b> <span class="ph">[to be filled in]</span> · Last update: October 2026</div>
+          <details><summary>Project details</summary>
+            <ul><li>Type: New build – detached house</li><li>Client: Private</li></ul>
+            <h4>Work in progress</h4>
+            <ul><li>Reinforced concrete structure</li><li>External walls in thermal block</li><li>Internal masonry walls</li><li>Skim-coat plaster on internal walls</li><li>ETICS external thermal insulation on the façades</li><li>Supply and installation of ceramic tiles</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="../img/vilar-1.jpg" alt="House under construction in Vilar de Pinheiro, street view" loading="lazy">
+          <img src="../img/vilar-2.jpg" alt="Interior of the Vilar de Pinheiro house with partition walls" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag live">In progress</span><span class="tag">Private client</span><span class="tag">Vila do Conde</span></div>
+          <h3>House – Vilar de Pinheiro</h3>
+          <p>A house in its finishing stage, where quality of workmanship shows in every detail. We manage every work front, from the façade insulation to the boundary walls, right up to handover.</p>
+          <div class="phase"><b>Current stage:</b> Finishes · Last update: October 2026</div>
+          <details><summary>Project details</summary>
+            <ul><li>Type: New build – house</li><li>Client: Private</li></ul>
+            <h4>Work in progress</h4>
+            <ul><li>Internal screeds</li><li>External concrete slabs</li><li>ETICS on the façade</li><li>Internal plastering and skim coats</li><li>Internal partition walls</li><li>Boundary walls</li></ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="portefolio" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Completed projects</span>
+    <h2>Portfolio</h2>
+    <p class="intro">Some of the projects we have completed. Each one reflects our commitment to quality workmanship and to the satisfaction of those who trust us.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="gallery">
+          <img src="../img/piscina-2.jpg" alt="House with pool in Vila do Conde at dusk" loading="lazy">
+          <img src="../img/piscina-3.jpg" alt="Rear façade and garden of the house with pool" loading="lazy">
+          <img src="../img/piscina-4.jpg" alt="House with pool – view from the garden" loading="lazy">
+        </div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Completed</span><span class="tag">Turnkey</span><span class="tag">Vila do Conde</span></div>
+          <h3>House with Pool – Vila do Conde</h3>
+          <p>A house designed for the future. Built on a turnkey basis, it combines luxury finishes with cutting-edge energy efficiency and home automation. A solar PV system with batteries efficiently powers the whole house (air conditioning, hot water, pool and lighting), all managed by an integrated smart-home system.</p>
+          <details><summary>Project details</summary>
+            <ul><li>Type: New build – detached house with pool</li><li>Client: Private</li><li>Contract: Turnkey</li></ul>
+            <h4>Energy and comfort</h4>
+            <ul><li>Solar PV panels with hybrid inverter and batteries</li><li>Heat pump with recirculation for instant hot water at every tap</li><li>Heat-recovery mechanical ventilation (MVHR)</li><li>Ducted air conditioning with ceiling-integrated diffusers</li></ul>
+            <h4>Smart home</h4>
+            <ul><li>Home automation throughout the house</li><li>Sectional gates and balcony LED lighting controlled by a Shelly system</li><li>Smart energy management</li></ul>
+            <h4>Automated pool</h4>
+            <ul><li>Automatic PVC slat cover</li><li>Mr. Pure heat pump heating</li><li>Salt electrolysis filtration</li><li>Rosagres Serena Mix tiling</li></ul>
+            <h4>Luxury finishes</h4>
+            <ul><li>Travertine and Calacatta ceramic finishes</li><li>Silestone and granite kitchens</li><li>Oak and walnut joinery</li><li>Bespoke artistic iron doors</li><li>Natural stone façade wall</li><li>Thermally broken window frames</li><li>Bruma taps with drinking-water filtration</li></ul>
+          </details>
+          <p class="quote">Luxury, comfort and energy independence in a single home.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[project photos]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Completed</span><span class="tag">Private client</span><span class="tag">Vila do Conde</span></div>
+          <h3>Roof Rehabilitation – Vila do Conde</h3>
+          <p>Full rehabilitation of a pitched roof and waterproofing of a flat roof. The result is a fully watertight roof, a longer service life for the building and a more valuable property.</p>
+          <details><summary>Project details</summary>
+            <ul><li>Type: Roof rehabilitation</li><li>Client: Private</li></ul>
+            <h4>Pitched roof</h4>
+            <ul><li>Removal of the existing roof</li><li>Supply and installation of underlay, battens and Marseille tiles</li><li>Replacement of ridges, flashings and gutters</li><li>New glass roof tiles</li><li>Chimney treatment</li></ul>
+            <h4>Flat roof</h4>
+            <ul><li>Removal of the existing tiles</li><li>Levelling of the base</li><li>Waterproofing with mineral-finish bitumen membrane</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[project photos]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Completed</span><span class="tag">Private client</span><span class="tag">Vila do Conde</span></div>
+          <h3>Apartment Rehabilitation – Vila do Conde</h3>
+          <p>Complete refurbishment of an apartment to create larger, more modern and more comfortable spaces. Removing walls opened up the layout and all services were renewed, giving the client a practically new home.</p>
+          <details><summary>Project details</summary>
+            <ul><li>Type: Apartment interior refurbishment</li><li>Client: Private</li></ul>
+            <h4>Work carried out</h4>
+            <ul><li>Removal of walls to open up the space</li><li>Plasterboard ceilings</li><li>New electrical system and lighting</li><li>Redesigned gas supply</li><li>Air-conditioning pre-installation</li><li>Vinyl flooring</li><li>New kitchen with Silestone worktop</li><li>Lacquered joinery: doors and wardrobes</li><li>Full interior painting</li></ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery"><div class="noimg"><span class="ph">[project photos]</span></div></div>
+        <div class="pbody">
+          <div class="tags"><span class="tag done">Completed</span><span class="tag">Private client</span><span class="tag">Mindelo, Vila do Conde</span></div>
+          <h3>Build with Pool – Mindelo</h3>
+          <p>A construction project with a pool, carried out by our teams from the structure through to the landscaping. We combined a solid reinforced concrete structure with external thermal insulation for comfort and energy efficiency, and redesigned the entire outdoor area.</p>
+          <details><summary>Project details</summary>
+            <ul><li>Type: Construction with pool and landscaping</li><li>Client: Private</li></ul>
+            <h4>Work carried out</h4>
+            <ul><li>Reinforced concrete structure</li><li>External walls in thermal block</li><li>Internal masonry and partition walls</li><li>ETICS external thermal insulation</li><li>Pool structure</li><li>External paving</li><li>Repair of the existing boundary walls</li></ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <h2>Planning a project?<br><span style="color:#e0a64a">Let's talk.</span></h2>
+    <a class="btn btn-primary" href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Request a quote</a>
+  </div>
+</div>
+
+<section id="contactos">
+  <div class="wrap">
+    <span class="eyebrow">Get in touch</span>
+    <h2>Contact</h2>
+    <p class="intro">Request a quote or ask us anything. We will get back to you as soon as possible.</p>
+    <div class="contact">
+      <ul class="clist">
+        <li><span class="ico" aria-hidden="true">☎</span><div><b>Phone</b><a href="tel:+351919894495">(+351) 919 894 495</a><br><small>Call to a Portuguese mobile network (Decree-Law 59/2021)</small></div></li>
+        <li><span class="ico" aria-hidden="true">✆</span><div><b>WhatsApp</b><a href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">Send a message</a><br><small>Request your quote directly on WhatsApp</small></div></li>
+        <li><span class="ico" aria-hidden="true">✉</span><div><b>Email</b><a href="mailto:somasexpoentes@gmail.com">somasexpoentes@gmail.com</a></div></li>
+        <li><span class="ico" aria-hidden="true">⌖</span><div><b>Address</b>Rua da Lagoa, n.º 122, Sala A<br>4485-378 Macieira da Maia – Vila do Conde</div></li>
+        <li><span class="ico" aria-hidden="true">§</span><div><b>Company</b>Somas &amp; Expoentes, Construção e Engenharia Unipessoal, Lda.<br>Tax no. (NIPC) 517 124 246 · Licence 105672-PUB</div></li>
+      </ul>
+      <div class="map">
+        <iframe title="Map – Rua da Lagoa 122, Macieira da Maia" loading="lazy" src="https://www.google.com/maps?q=Rua+da+Lagoa+122,+4485-378+Macieira+da+Maia,+Vila+do+Conde&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Somas &amp; Expoentes</h4>
+        <p>Construção e Engenharia Unipessoal, Lda.<br>Public and private works · Licence 105672-PUB<br>Tax no. (NIPC) 517 124 246<br>Rua da Lagoa, n.º 122, Sala A, 4485-378 Macieira da Maia – Vila do Conde</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="#servicos">Services</a></li><li><a href="#obras">Ongoing works</a></li><li><a href="#portefolio">Portfolio</a></li><li><a href="#contactos">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+351919894495">(+351) 919 894 495</a></li><li><a href="mailto:somasexpoentes@gmail.com">somasexpoentes@gmail.com</a></li><li><a href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.livroreclamacoes.pt" rel="noopener">Complaints Book (Livro de Reclamações)</a></li></ul>
+      </div>
+    </div>
+    <div class="legal"><span>© <span id="y">2026</span> Somas &amp; Expoentes. All rights reserved.</span><span>We build trust. We shape the future.</span></div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+351919894495">☎ Call</a><a href="https://wa.me/351919894495?text=Hello!%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20project." target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="lightbox" onclick="this.classList.remove('open')"><img alt=""></div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('.gallery img').forEach(function(i){i.addEventListener('click',function(){var l=document.querySelector('.lightbox');l.querySelector('img').src=i.src;l.querySelector('img').alt=i.alt;l.classList.add('open')})});
+</script>
+</body>
+</html>
