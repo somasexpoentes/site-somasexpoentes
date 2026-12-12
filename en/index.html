@@ -95,7 +95,7 @@
   .lb-btn:hover{background:rgba(255,255,255,.3)}
   .lb-prev{left:16px}.lb-next{right:16px}
   .lb-close{position:absolute;top:14px;right:16px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
-  .lb-count{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#cfd8de;font-size:14px}
+  .lb-count{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#cfd8de;font-size:14px;width:max-content;max-width:90vw;text-align:center}
   .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
   .pbody{padding:30px 32px 32px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -383,15 +383,26 @@
       </article>
 
       <article class="project">
-        <div class="gallery"><div class="noimg"><span class="ph">[project photos]</span></div></div>
+        <div class="gallery">
+          <img src="../img/apartamento-1.jpg" alt="Refurbished living room with vinyl flooring, stone wall and oak slats" loading="lazy">
+          <img src="../img/apartamento-2.jpg" alt="New bathroom with grey micro-cement-effect tiles and backlit mirror" loading="lazy">
+          <img src="../img/apartamento-3.jpg" alt="Bedroom with new wardrobe and vinyl flooring" loading="lazy">
+          <img class="more" src="../img/apartamento-4.jpg" alt="Before: bedroom with the old timber floor" loading="lazy">
+          <img class="more" src="../img/apartamento-5.jpg" alt="After: bedroom with vinyl flooring, false ceiling and new lighting" loading="lazy">
+          <img class="more" src="../img/apartamento-6.jpg" alt="Before: old timber wardrobe" loading="lazy">
+          <img class="more" src="../img/apartamento-7.jpg" alt="After: lacquered doors and wardrobes" loading="lazy">
+          <img class="more" src="../img/apartamento-8.jpg" alt="Before: corridor with the old timber doors" loading="lazy">
+          <img class="more" src="../img/apartamento-9.jpg" alt="After: corridor with vinyl flooring and lacquered doors" loading="lazy">
+          <button type="button" class="gmore" aria-label="View all 9 photos">📷 View all photos (9)</button>
+        </div>
         <div class="pbody">
-          <div class="tags"><span class="tag done">Completed</span><span class="tag">Private client</span><span class="tag">Vila do Conde</span></div>
-          <h3>Apartment Rehabilitation – Vila do Conde</h3>
-          <p>Complete refurbishment of an apartment to create larger, more modern and more comfortable spaces. Removing walls opened up the layout and all services were renewed, giving the client a practically new home.</p>
+          <div class="tags"><span class="tag done">Completed</span><span class="tag">Private client</span><span class="tag">Mindelo, Vila do Conde</span></div>
+          <h3>Apartment Refurbishment – Mindelo, Vila do Conde</h3>
+          <p>Complete refurbishment of an apartment, with new finishes in every room. The vinyl flooring, lacquered joinery and oak slats give the home a contemporary, bright and welcoming feel, complemented by brand-new bathrooms.</p>
           <details><summary>Project details</summary>
             <ul><li>Type: Apartment interior refurbishment</li><li>Client: Private</li></ul>
             <h4>Work carried out</h4>
-            <ul><li>Removal of walls to open up the space</li><li>Plasterboard ceilings</li><li>New electrical system and lighting</li><li>Redesigned gas supply</li><li>Air-conditioning pre-installation</li><li>Vinyl flooring</li><li>New kitchen with Silestone worktop</li><li>Lacquered joinery: doors and wardrobes</li><li>Full interior painting</li></ul>
+            <ul><li>Vinyl flooring throughout the apartment</li><li>New bathrooms with grey micro-cement-effect ceramic tiles</li><li>New lighting</li><li>New lacquered joinery for doors and wardrobes</li><li>Movable oak slatted panel concealing the stair access</li><li>False ceilings</li><li>Full repaint</li></ul>
           </details>
         </div>
       </article>
@@ -479,7 +490,7 @@
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 (function(){var l=document.querySelector('.lightbox'),im=l.querySelector('img'),ct=l.querySelector('.lb-count'),set=[],n=0;
-function show(k){n=(k+set.length)%set.length;im.src=set[n].src;im.alt=set[n].alt;ct.textContent=set.length>1?(n+1)+' / '+set.length:'';l.querySelectorAll('.lb-btn').forEach(function(b){b.style.display=set.length>1?'':'none'});}
+function show(k){n=(k+set.length)%set.length;im.src=set[n].src;im.alt=set[n].alt;ct.textContent=(set.length>1?(n+1)+' / '+set.length+' · ':'')+set[n].alt;l.querySelectorAll('.lb-btn').forEach(function(b){b.style.display=set.length>1?'':'none'});}
 function open(g,k){set=[].slice.call(g.querySelectorAll('img'));show(k);l.classList.add('open');}
 function close(){l.classList.remove('open');}
 document.querySelectorAll('.gallery').forEach(function(g){g.querySelectorAll('img').forEach(function(i,k){i.addEventListener('click',function(){open(g,k)})});var b=g.querySelector('.gmore');if(b)b.addEventListener('click',function(){open(g,0)});});

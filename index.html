@@ -95,7 +95,7 @@
   .lb-btn:hover{background:rgba(255,255,255,.3)}
   .lb-prev{left:16px}.lb-next{right:16px}
   .lb-close{position:absolute;top:14px;right:16px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
-  .lb-count{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#cfd8de;font-size:14px}
+  .lb-count{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#cfd8de;font-size:14px;width:max-content;max-width:90vw;text-align:center}
   .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
   .pbody{padding:30px 32px 32px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -383,15 +383,26 @@
       </article>
 
       <article class="project">
-        <div class="gallery"><div class="noimg"><span class="ph">[fotografias da obra]</span></div></div>
+        <div class="gallery">
+          <img src="img/apartamento-1.jpg" alt="Sala renovada com pavimento vinílico, parede em pedra e ripado em carvalho" loading="lazy">
+          <img src="img/apartamento-2.jpg" alt="Casa de banho nova com cerâmico cinzento efeito microcimento e espelho retroiluminado" loading="lazy">
+          <img src="img/apartamento-3.jpg" alt="Quarto com roupeiro novo e pavimento vinílico" loading="lazy">
+          <img class="more" src="img/apartamento-4.jpg" alt="Antes: quarto com pavimento em madeira antigo" loading="lazy">
+          <img class="more" src="img/apartamento-5.jpg" alt="Depois: quarto com pavimento vinílico, teto falso e iluminação nova" loading="lazy">
+          <img class="more" src="img/apartamento-6.jpg" alt="Antes: roupeiro antigo em madeira" loading="lazy">
+          <img class="more" src="img/apartamento-7.jpg" alt="Depois: portas e roupeiros em carpintaria lacada" loading="lazy">
+          <img class="more" src="img/apartamento-8.jpg" alt="Antes: corredor com portas antigas em madeira" loading="lazy">
+          <img class="more" src="img/apartamento-9.jpg" alt="Depois: corredor com pavimento vinílico e portas lacadas" loading="lazy">
+          <button type="button" class="gmore" aria-label="Ver as 9 fotografias">📷 Ver todas as fotos (9)</button>
+        </div>
         <div class="pbody">
-          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Cliente particular</span><span class="tag">Vila do Conde</span></div>
-          <h3>Reabilitação de Apartamento – Vila do Conde</h3>
-          <p>Reabilitação integral de um apartamento, pensada para criar espaços mais amplos, modernos e confortáveis. A demolição de paredes abriu o espaço e todas as infraestruturas foram renovadas, entregando ao cliente uma casa praticamente nova.</p>
+          <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Cliente particular</span><span class="tag">Mindelo, Vila do Conde</span></div>
+          <h3>Reabilitação de Apartamento – Mindelo, Vila do Conde</h3>
+          <p>Reabilitação completa de um apartamento, com novos acabamentos em todas as divisões. O pavimento vinílico, a carpintaria lacada e o ripado em carvalho dão ao espaço um ambiente atual, luminoso e acolhedor, com casas de banho totalmente novas.</p>
           <details><summary>Ficha da obra</summary>
             <ul><li>Tipo de obra: Reabilitação interior de apartamento</li><li>Cliente: Particular</li></ul>
             <h4>Trabalhos executados</h4>
-            <ul><li>Demolição de paredes para dar mais amplitude ao apartamento</li><li>Tetos em gesso cartonado</li><li>Sistema elétrico novo e iluminação nova</li><li>Redefinição da rede de gás</li><li>Pré-instalação de ar condicionado</li><li>Pavimento em vinil</li><li>Cozinha nova com bancada em Silestone</li><li>Carpintaria lacada: portas e roupeiros</li><li>Pintura total do interior</li></ul>
+            <ul><li>Pavimento vinílico em todo o apartamento</li><li>Casas de banho novas com cerâmico cinzento efeito microcimento</li><li>Iluminação nova</li><li>Carpintaria lacada nova em portas e roupeiros</li><li>Ripado em carvalho móvel que oculta o acesso às escadas</li><li>Tetos falsos</li><li>Pintura geral</li></ul>
           </details>
         </div>
       </article>
@@ -479,7 +490,7 @@
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 (function(){var l=document.querySelector('.lightbox'),im=l.querySelector('img'),ct=l.querySelector('.lb-count'),set=[],n=0;
-function show(k){n=(k+set.length)%set.length;im.src=set[n].src;im.alt=set[n].alt;ct.textContent=set.length>1?(n+1)+' / '+set.length:'';l.querySelectorAll('.lb-btn').forEach(function(b){b.style.display=set.length>1?'':'none'});}
+function show(k){n=(k+set.length)%set.length;im.src=set[n].src;im.alt=set[n].alt;ct.textContent=(set.length>1?(n+1)+' / '+set.length+' · ':'')+set[n].alt;l.querySelectorAll('.lb-btn').forEach(function(b){b.style.display=set.length>1?'':'none'});}
 function open(g,k){set=[].slice.call(g.querySelectorAll('img'));show(k);l.classList.add('open');}
 function close(){l.classList.remove('open');}
 document.querySelectorAll('.gallery').forEach(function(g){g.querySelectorAll('img').forEach(function(i,k){i.addEventListener('click',function(){open(g,k)})});var b=g.querySelector('.gmore');if(b)b.addEventListener('click',function(){open(g,0)});});
