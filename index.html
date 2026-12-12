@@ -87,6 +87,15 @@
   .gallery img:first-child{grid-column:1/-1;aspect-ratio:16/10}
   .gallery img:nth-child(2):last-child{grid-column:1/-1;aspect-ratio:16/9}
   .gallery img:only-child{grid-column:1/-1;grid-row:1/-1;height:100%;min-height:300px;aspect-ratio:auto}
+  .gallery{position:relative}
+  .gallery img.more{display:none}
+  .gmore{position:absolute;right:12px;bottom:12px;background:rgba(8,26,36,.82);color:#fff;border:0;border-radius:20px;padding:8px 14px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer}
+  .gmore:hover{background:var(--brand)}
+  .lb-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.14);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:30px;line-height:1;cursor:pointer}
+  .lb-btn:hover{background:rgba(255,255,255,.3)}
+  .lb-prev{left:16px}.lb-next{right:16px}
+  .lb-close{position:absolute;top:14px;right:16px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
+  .lb-count{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#cfd8de;font-size:14px}
   .gallery .noimg{grid-column:1/-1;display:grid;place-items:center;min-height:280px;color:#6b7785;font-size:14px;text-align:center;padding:20px}
   .pbody{padding:30px 32px 32px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -302,6 +311,14 @@
           <img src="img/piscina-2.jpg" alt="Moradia com piscina em Vila do Conde, ao entardecer" loading="lazy">
           <img src="img/piscina-3.jpg" alt="Fachada posterior e jardim da moradia com piscina" loading="lazy">
           <img src="img/piscina-4.jpg" alt="Moradia com piscina – vista do jardim" loading="lazy">
+          <img class="more" src="img/piscina-5.jpg" alt="Sala de estar com janelas de correr para o jardim" loading="lazy">
+          <img class="more" src="img/piscina-6.jpg" alt="Casa de banho em mármore com espelho retroiluminado" loading="lazy">
+          <img class="more" src="img/piscina-7.jpg" alt="Escada em madeira com guarda de ripas e parede em pedra" loading="lazy">
+          <img class="more" src="img/piscina-8.jpg" alt="Corredor com roupeiros em madeira e iluminação LED" loading="lazy">
+          <img class="more" src="img/piscina-9.jpg" alt="Suite com closet e casa de banho com porta de correr" loading="lazy">
+          <img class="more" src="img/piscina-10.jpg" alt="Passagem em arco para a casa de banho" loading="lazy">
+          <img class="more" src="img/piscina-11.jpg" alt="Garagem com parede em pedra e iluminação indireta" loading="lazy">
+          <button type="button" class="gmore" aria-label="Ver as 10 fotografias">📷 Ver todas as fotos (10)</button>
         </div>
         <div class="pbody">
           <div class="tags"><span class="tag done">Obra concluída</span><span class="tag">Chave na mão</span><span class="tag">Vila do Conde</span></div>
@@ -423,10 +440,21 @@
 </footer>
 
 <div class="callbar"><a href="tel:+351919894495">☎ Ligar</a><a href="https://wa.me/351919894495?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20uma%20obra." target="_blank" rel="noopener">WhatsApp</a></div>
-<div class="lightbox" onclick="this.classList.remove('open')"><img alt=""></div>
+<div class="lightbox" role="dialog" aria-modal="true"><img alt=""><button type="button" class="lb-btn lb-prev" aria-label="Anterior">‹</button><button type="button" class="lb-btn lb-next" aria-label="Seguinte">›</button><button type="button" class="lb-close" aria-label="Fechar">×</button><span class="lb-count"></span></div>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
-document.querySelectorAll('.gallery img').forEach(function(i){i.addEventListener('click',function(){var l=document.querySelector('.lightbox');l.querySelector('img').src=i.src;l.querySelector('img').alt=i.alt;l.classList.add('open')})});
+(function(){var l=document.querySelector('.lightbox'),im=l.querySelector('img'),ct=l.querySelector('.lb-count'),set=[],n=0;
+function show(k){n=(k+set.length)%set.length;im.src=set[n].src;im.alt=set[n].alt;ct.textContent=set.length>1?(n+1)+' / '+set.length:'';l.querySelectorAll('.lb-btn').forEach(function(b){b.style.display=set.length>1?'':'none'});}
+function open(g,k){set=[].slice.call(g.querySelectorAll('img'));show(k);l.classList.add('open');}
+function close(){l.classList.remove('open');}
+document.querySelectorAll('.gallery').forEach(function(g){g.querySelectorAll('img').forEach(function(i,k){i.addEventListener('click',function(){open(g,k)})});var b=g.querySelector('.gmore');if(b)b.addEventListener('click',function(){open(g,0)});});
+l.querySelector('.lb-prev').addEventListener('click',function(e){e.stopPropagation();show(n-1)});
+l.querySelector('.lb-next').addEventListener('click',function(e){e.stopPropagation();show(n+1)});
+im.addEventListener('click',function(e){e.stopPropagation();if(set.length>1)show(n+1)});
+l.addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(!l.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1);});
+var x0=null;l.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});l.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){show(d<0?n+1:n-1)}x0=null},{passive:true});
+})();
 </script>
 </body>
 </html>
