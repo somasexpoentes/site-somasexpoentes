@@ -69,12 +69,16 @@
           <label>Email<input type="email" name="email" autocomplete="email"></label>
           <label>Type of work *<select name="Tipo de obra" required>
             <option value="">Select…</option>
-            <option value="Construção nova">New build (house, building)</option>
-            <option value="Reabilitação / remodelação">Refurbishment / renovation</option>
-            <option value="Cobertura">Roofing</option>
-            <option value="Ampliação">Extension</option>
-            <option>Public works</option>
-            <option value="Outro">Other</option>
+            <option value="Moradia (construção nova)" data-k="moradia">House (new build)</option>
+            <option value="Apartamento" data-k="apartamento">Apartment</option>
+            <option value="Cozinha" data-k="cozinha">Kitchen</option>
+            <option value="Casa de banho" data-k="wc">Bathroom</option>
+            <option value="Sala e quartos" data-k="sala">Living room & bedrooms</option>
+            <option value="Cobertura" data-k="cobertura">Roofing</option>
+            <option value="Espaço comercial" data-k="comercial">Commercial space</option>
+            <option value="Obra pública" data-k="publica">Public works</option>
+            <option value="Ampliação" data-k="ampliacao">Extension</option>
+            <option value="Outro" data-k="outro">Other</option>
           </select></label>
           <label class="full">Project location *<input type="text" name="Local da obra" required placeholder="E.g. Mindelo, Vila do Conde"></label>
           <label class="full">Project description<textarea name="Descrição" rows="4" placeholder="What you would like to do, approximate areas, timescales…"></textarea></label>

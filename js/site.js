@@ -15,10 +15,7 @@ var x0=null;l.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
 function upd(){box.style.setProperty('--p',r.value+'%')}r.addEventListener('input',upd);
 t.forEach(function(x,k){x.addEventListener('click',function(){t.forEach(function(y){y.classList.remove('on');y.setAttribute('aria-selected','false')});x.classList.add('on');x.setAttribute('aria-selected','true');var base=bf.src.slice(0,bf.src.lastIndexOf('img/'));bf.src=base+P[k][0];af.src=base+P[k][1];r.value=50;upd();})});
 P.forEach(function(q){q.forEach(function(u){var i=new Image();i.src=bf.src.slice(0,bf.src.lastIndexOf('img/'))+u})});});})();
-(function(){var f=document.querySelector('.qform form');if(!f)return;var m=location.search.match(/[?&]tipo=(\w+)/);if(!m)return;
-var en=(document.documentElement.lang||'').indexOf('en')===0;
-var T={moradia:[1,'Moradia','House'],apartamento:[2,'Apartamento','Apartment'],cozinha:[2,'Cozinha','Kitchen'],wc:[2,'Casa de banho','Bathroom'],sala:[2,'Sala e quartos','Living room and bedrooms'],cobertura:[3,'Cobertura','Roof'],comercial:[2,'Espaço comercial','Commercial space'],publica:[5,'Obra pública','Public works']}[m[1]];if(!T)return;
-var sel=f.querySelector('select');if(sel)sel.selectedIndex=T[0];var d=f.querySelector('textarea');if(d&&!d.value)d.value=(en?'I am interested in: ':'Pretendo: ')+T[en?2:1]+'. ';})();
+(function(){var f=document.querySelector('.qform form');if(!f)return;var m=location.search.match(/[?&]tipo=(\w+)/);if(!m)return;var o=f.querySelector('option[data-k="'+m[1]+'"]');if(o)o.selected=true;})();
 (function(){var f=document.querySelector('.qform form');if(!f)return;var e=document.getElementById('qerr');
 if(/[?&]enviado=1/.test(location.search)){document.getElementById('qok').hidden=false;}
 f.addEventListener('submit',function(ev){var t=0;f.querySelectorAll('input[type=file]').forEach(function(i){[].forEach.call(i.files,function(x){t+=x.size})});if(t>10*1024*1024){ev.preventDefault();e.hidden=false;e.scrollIntoView({block:'center'});}else{e.hidden=true;}});
