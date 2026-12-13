@@ -256,7 +256,7 @@
   @keyframes xrl{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
   @keyframes xns{from{opacity:.75}to{opacity:1}}
   .xmas-santa .g4{animation:xgf .45s .22s ease-in-out infinite alternate}
-  .xmas-bubble{position:absolute;left:14px;bottom:172px;white-space:nowrap;background:#fff;color:#16232d;font-weight:800;font-size:14px;padding:7px 12px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;animation:xbub 24s linear infinite}
+  .xmas-bubble{text-decoration:none;position:absolute;left:14px;bottom:172px;white-space:nowrap;background:#fff;color:#16232d;font-weight:800;font-size:14px;padding:7px 12px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;animation:xbub 24s linear infinite}
   .xmas-bubble:after{content:"";position:absolute;left:58px;bottom:-7px;border:7px solid transparent;border-top-color:#fff;border-bottom:0}
   @keyframes xtrip{0%{transform:translateX(-10px)}46%{transform:translateX(calc(100vw - 390px))}50%{transform:translateX(calc(100vw - 390px))}96%{transform:translateX(-10px)}100%{transform:translateX(-10px)}}
   @keyframes xflip{0%,46%{transform:scaleX(1)}48%,96%{transform:scaleX(-1)}98%,100%{transform:scaleX(1)}}
