@@ -192,6 +192,15 @@
     .callbar a+a{background:#1f9d55}
     body{padding-bottom:54px}
   }
+  .news-list{display:grid;gap:28px}
+  .news-item{display:grid;grid-template-columns:1fr 1.2fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .news-item .gallery img{aspect-ratio:4/3;min-height:0}
+  .nbody{padding:30px 32px}
+  .nbody time{display:block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);margin-bottom:8px}
+  .nbody h3{font-size:22px;line-height:1.3;margin-bottom:10px}
+  .nbody p{color:var(--ink-2);margin-bottom:12px}
+  .nlink{font-weight:700;text-decoration:none;color:var(--brand)}
+  @media (max-width:900px){.news-item{grid-template-columns:1fr}.nbody{padding:24px}}
   /* Modo natalício: ativo de 1 dez a 6 jan (classe .natal posta pelo JS) */
   .xmas-bar{display:none}
   .natal .xmas-bar{display:block;background:linear-gradient(90deg,#005578,#0073a0 50%,#005578);color:#fff;text-align:center;font-size:14px;font-weight:600;letter-spacing:.02em;padding:9px 16px;position:relative;z-index:51}
