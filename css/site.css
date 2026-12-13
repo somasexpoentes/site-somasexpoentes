@@ -245,7 +245,7 @@
   .gdraw .tt{font-size:10.5px;font-weight:600;fill:#4a6878}
   @media (max-width:900px){.guide{grid-template-columns:1fr;padding:24px;gap:24px}.guide-apartamento .gdraw{order:0}.gsteps{grid-template-columns:1fr}}
   /* Modo natalício: ativo de 1 dez a 6 jan (classe .natal posta pelo JS) */
-  .xmas-crane{position:absolute;right:2%;top:0;height:72%;max-height:430px;z-index:1;pointer-events:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+  .xmas-crane{position:absolute;right:max(90px,8%);bottom:0;height:min(66%,440px);z-index:1;pointer-events:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
   .xmas-crane .trolley{animation:xtr 9s ease-in-out infinite alternate}
   .xmas-crane .swing{transform-origin:75px 69px;animation:xsw 2.6s ease-in-out infinite alternate}
   .xmas-crane .cable{transform-origin:75px 69px;animation:xcb 9s ease-in-out infinite alternate}
@@ -306,7 +306,8 @@
   @keyframes xhd{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
   @keyframes xwk{0%,40%,46%,100%{transform:scaleY(1)}43%{transform:scaleY(.1)}}
   @keyframes xgf{from{transform:translateY(0)}to{transform:translateY(-4px)}}
-  @media (max-width:900px){.xmas-crane{top:auto;bottom:0;height:190px;right:4px}.natal .hero{padding-bottom:210px}.natal .band{padding-bottom:192px}.xmas-walker,.xmas-santa{width:256px}.xmas-bubble{left:0;bottom:122px;font-size:13px}.xmas-bubble:after{left:44px}
+  @media (max-width:900px){.xmas-crane{bottom:0;height:260px;right:90px}.natal .hero{padding-bottom:230px}}
+  @media (max-width:600px){.xmas-crane{height:190px;right:70px}.natal .hero{padding-bottom:210px}.natal .band{padding-bottom:192px}.xmas-walker,.xmas-santa{width:256px}.xmas-bubble{left:0;bottom:122px;font-size:13px}.xmas-bubble:after{left:44px}
     @keyframes xtrip{0%{transform:translateX(-8px)}46%{transform:translateX(calc(100vw - 262px))}50%{transform:translateX(calc(100vw - 262px))}96%{transform:translateX(-8px)}100%{transform:translateX(-8px)}}}
   @media (prefers-reduced-motion:reduce){.xmas-crane *,.xmas-walker,.xmas-walker *{animation:none!important}.xmas-bubble{opacity:1}}
 
