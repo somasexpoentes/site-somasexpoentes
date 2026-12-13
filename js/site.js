@@ -21,3 +21,16 @@ f.addEventListener('submit',function(ev){var t=0;f.querySelectorAll('input[type=
 })();
 (function(){var CF_TOKEN='';/* Cloudflare Web Analytics: sem cookies */
 if(CF_TOKEN){var c=document.createElement('script');c.defer=true;c.src='https://static.cloudflareinsights.com/beacon.min.js';c.setAttribute('data-cf-beacon',JSON.stringify({token:CF_TOKEN}));document.body.appendChild(c);}})();
+(function(){var d=new Date(),m=d.getMonth(),day=d.getDate();
+if(!((m===11&&day>=1)||(m===0&&day<=6)))return; /* fora da época: site normal */
+var h=document.documentElement;h.classList.add('natal');var en=(h.lang||'').indexOf('en')===0;
+var bar=document.createElement('div');bar.className='xmas-bar';bar.setAttribute('role','note');
+bar.innerHTML='<span class="st" aria-hidden="true">✦</span>'+(en?'<b>Season\'s Greetings!</b> Somas &amp; Expoentes wishes you a Merry Christmas and a Happy New Year.':'<b>Boas Festas!</b> A Somas &amp; Expoentes deseja-lhe um Feliz Natal e um Próspero Ano Novo.')+'<span class="st" aria-hidden="true">✦</span>';
+document.body.insertBefore(bar,document.body.firstChild);
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.querySelectorAll('.hero,.band').forEach(function(el){var c=document.createElement('canvas');c.className='snow';c.setAttribute('aria-hidden','true');el.insertBefore(c,el.firstChild);
+var x=c.getContext('2d'),W,Hh,f=[],N=el.classList.contains('hero')?70:35;
+function rs(){W=c.width=el.offsetWidth;Hh=c.height=el.offsetHeight}rs();addEventListener('resize',rs);
+for(var i=0;i<N;i++)f.push({x:Math.random()*W,y:Math.random()*Hh,r:Math.random()*2.2+.8,v:Math.random()*.6+.3,w:Math.random()*Math.PI*2});
+(function t(){x.clearRect(0,0,W,Hh);x.fillStyle='rgba(255,255,255,.8)';f.forEach(function(p){p.y+=p.v;p.w+=.01;p.x+=Math.sin(p.w)*.3;if(p.y>Hh+5){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()});requestAnimationFrame(t)})();});
+})();
