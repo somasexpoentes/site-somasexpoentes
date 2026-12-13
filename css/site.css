@@ -212,12 +212,16 @@
   .gsteps b{display:block;font-size:16px}
   .gsteps li span:not(.gn){color:var(--ink-2);font-size:14.5px}
   .gclose{font-weight:700;margin-bottom:18px}
-  .gdraw{background:var(--brand-soft);border-radius:var(--radius);padding:24px;color:var(--brand-dark)}
+  .gdraw{background:var(--brand-soft);border-radius:var(--radius);padding:14px;color:var(--brand-dark)}
   .gdraw svg{width:100%;height:auto;display:block}
   .gdraw .acc{stroke:var(--brand)}
   .gdraw .dim{stroke:#7d97a6}
-  .gdraw text{font:12px Inter,Arial,sans-serif;fill:#5f7a8a;stroke:none}
-  .gdraw .lbl text{font-size:13px;font-weight:600;fill:var(--brand-dark)}
+  .gdraw text{font-family:Inter,Arial,sans-serif;fill:#16232d;stroke:none}
+  .gdraw .dt{font-size:9.5px}
+  .gdraw .ds{font-size:7.5px}
+  .gdraw .rm{font-size:9.5px;font-weight:700;fill:#005578;letter-spacing:.04em}
+  .gdraw .ar{font-size:8.5px;fill:#4a6878}
+  .gdraw .tt{font-size:10.5px;font-weight:600;fill:#4a6878}
   @media (max-width:900px){.guide{grid-template-columns:1fr;padding:24px;gap:24px}.guide-apartamento .gdraw{order:0}.gsteps{grid-template-columns:1fr}}
   /* Modo natalício: ativo de 1 dez a 6 jan (classe .natal posta pelo JS) */
   .xmas-crane{position:absolute;right:2%;top:0;height:72%;max-height:430px;z-index:1;pointer-events:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
