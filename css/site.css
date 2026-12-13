@@ -274,6 +274,22 @@
   @media (max-width:900px){.xmas-gifts{display:block;position:absolute;right:auto;left:100%;margin:0 0 0 10px;height:30px;width:52px}}
   @media (max-width:360px){.xmas-gifts{display:none}}
   @media (prefers-reduced-motion:reduce){.xmas-gifts g{animation:none!important}}
+  .xmas-obra{position:absolute;bottom:0;right:calc(max(90px,8%) + 120px);width:min(400px,30vw);height:auto;z-index:1;pointer-events:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+  .xmas-obra .pop{animation:xpop 5s ease-in-out infinite}
+  @keyframes xpop{0%,12%{transform:translateY(34px)}28%,62%{transform:translateY(0)}78%,100%{transform:translateY(34px)}}
+  .xmas-obra .wave{transform-origin:91px 32px;animation:xwv .4s ease-in-out infinite alternate}
+  @keyframes xwv{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+  .xmas-obra .drumstripes{animation:xdr 1s linear infinite}
+  @keyframes xdr{to{transform:translateX(16px)}}
+  .xmas-obra .e1{animation:xe1 1.6s ease-in-out infinite alternate}
+  @keyframes xe1{from{transform:translateX(-6px)}to{transform:translateX(4px)}}
+  .xmas-obra .elf1,.xmas-obra .elf2{animation:xbb .3s ease-in-out infinite alternate}
+  .xmas-obra .trowel{transform-origin:250px 12px;animation:xtw .5s ease-in-out infinite alternate}
+  @keyframes xtw{from{transform:rotate(-25deg)}to{transform:rotate(20deg)}}
+  @keyframes xbk0{0%,4%{opacity:0;transform:translateY(-14px)}7%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb0{animation:xbk0 14s ease-out infinite}@keyframes xbk1{0%,10%{opacity:0;transform:translateY(-14px)}13%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb1{animation:xbk1 14s ease-out infinite}@keyframes xbk2{0%,16%{opacity:0;transform:translateY(-14px)}19%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb2{animation:xbk2 14s ease-out infinite}@keyframes xbk3{0%,22%{opacity:0;transform:translateY(-14px)}25%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb3{animation:xbk3 14s ease-out infinite}@keyframes xbk4{0%,28%{opacity:0;transform:translateY(-14px)}31%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb4{animation:xbk4 14s ease-out infinite}@keyframes xbk5{0%,34%{opacity:0;transform:translateY(-14px)}37%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb5{animation:xbk5 14s ease-out infinite}@keyframes xbk6{0%,40%{opacity:0;transform:translateY(-14px)}43%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb6{animation:xbk6 14s ease-out infinite}@keyframes xbk7{0%,46%{opacity:0;transform:translateY(-14px)}49%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb7{animation:xbk7 14s ease-out infinite}@keyframes xbk8{0%,52%{opacity:0;transform:translateY(-14px)}55%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb8{animation:xbk8 14s ease-out infinite}@keyframes xbk9{0%,58%{opacity:0;transform:translateY(-14px)}61%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb9{animation:xbk9 14s ease-out infinite}@keyframes xbk10{0%,64%{opacity:0;transform:translateY(-14px)}67%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb10{animation:xbk10 14s ease-out infinite}@keyframes xbk11{0%,70%{opacity:0;transform:translateY(-14px)}73%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb11{animation:xbk11 14s ease-out infinite}@keyframes xbk12{0%,76%{opacity:0;transform:translateY(-14px)}79%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb12{animation:xbk12 14s ease-out infinite}@keyframes xbk13{0%,82%{opacity:0;transform:translateY(-14px)}85%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.xmas-obra .xb13{animation:xbk13 14s ease-out infinite}
+  @media (max-width:900px){.xmas-obra{width:240px;right:150px}}
+  @media (max-width:600px){.xmas-obra{width:170px;right:100px}}
+  @media (prefers-reduced-motion:reduce){.xmas-obra *{animation:none!important}}
   .natal .band{padding-bottom:232px}
   .xmas-walker{position:absolute;bottom:0;left:0;width:370px;z-index:1;animation:xtrip 24s linear infinite}
   .xmas-santa{display:block;width:370px;height:auto;overflow:visible;animation:xflip 24s linear infinite}
