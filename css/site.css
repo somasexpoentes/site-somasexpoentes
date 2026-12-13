@@ -201,6 +201,24 @@
   .nbody p{color:var(--ink-2);margin-bottom:12px}
   .nlink{font-weight:700;text-decoration:none;color:var(--brand)}
   @media (max-width:900px){.news-item{grid-template-columns:1fr}.nbody{padding:24px}}
+  /* Guias "Como trabalhamos" (página Serviços) - bloco de teste, fácil de remover */
+  .guide{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:var(--radius);padding:36px;margin-bottom:34px}
+  .guide-apartamento .gdraw{order:-1}
+  .guide h3{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:8px 0 22px}
+  .guide h3 span{color:var(--brand)}
+  .gsteps{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-bottom:20px}
+  .gsteps li{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .gn{font-weight:800;font-size:20px;color:var(--brand);min-width:30px;line-height:1.2}
+  .gsteps b{display:block;font-size:16px}
+  .gsteps li span:not(.gn){color:var(--ink-2);font-size:14.5px}
+  .gclose{font-weight:700;margin-bottom:18px}
+  .gdraw{background:var(--brand-soft);border-radius:var(--radius);padding:24px;color:var(--brand-dark)}
+  .gdraw svg{width:100%;height:auto;display:block}
+  .gdraw .acc{stroke:var(--brand)}
+  .gdraw .dim{stroke:#7d97a6}
+  .gdraw text{font:12px Inter,Arial,sans-serif;fill:#5f7a8a;stroke:none}
+  .gdraw .lbl text{font-size:13px;font-weight:600;fill:var(--brand-dark)}
+  @media (max-width:900px){.guide{grid-template-columns:1fr;padding:24px;gap:24px}.guide-apartamento .gdraw{order:0}.gsteps{grid-template-columns:1fr}}
   /* Modo natalício: ativo de 1 dez a 6 jan (classe .natal posta pelo JS) */
   .xmas-bar{display:none}
   .natal .xmas-bar{display:block;background:linear-gradient(90deg,#005578,#0073a0 50%,#005578);color:#fff;text-align:center;font-size:14px;font-weight:600;letter-spacing:.02em;padding:9px 16px;position:relative;z-index:51}
