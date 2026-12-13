@@ -221,18 +221,41 @@
   @media (max-width:900px){.guide{grid-template-columns:1fr;padding:24px;gap:24px}.guide-apartamento .gdraw{order:0}.gsteps{grid-template-columns:1fr}}
   /* Modo natalício: ativo de 1 dez a 6 jan (classe .natal posta pelo JS) */
   .xmas-crane{position:absolute;right:2%;top:0;height:72%;max-height:430px;z-index:1;pointer-events:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
-  .xmas-crane .swing{transform-origin:75px 69px;animation:xsw 3.2s ease-in-out infinite alternate}
-  .xmas-crane .star{filter:drop-shadow(0 0 8px rgba(243,210,122,.9))}
-  .xmas-crane .xl circle{animation:xbl 1.4s steps(2,jump-none) infinite}
-  @keyframes xsw{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
-  @keyframes xbl{0%{opacity:1}100%{opacity:.25}}
-  .xmas-santa{position:absolute;bottom:0;left:50%;margin-left:-60px;height:140px;z-index:1;pointer-events:none}
-  .xmas-santa .walk{animation:xwk 6s ease-in-out infinite alternate}
-  .xmas-santa .bob{animation:xbb .6s ease-in-out infinite alternate}
-  @keyframes xwk{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
-  @keyframes xbb{from{transform:translateY(0)}to{transform:translateY(-2px)}}
-  @media (max-width:900px){.xmas-crane{top:auto;bottom:0;height:190px;right:4px}.natal .hero{padding-bottom:210px}.xmas-santa{left:auto;right:8px;margin:0;height:84px}.natal .band{padding-bottom:96px}}
-  @media (prefers-reduced-motion:reduce){.xmas-crane *,.xmas-santa *{animation:none!important}}
+  .xmas-crane .trolley{animation:xtr 9s ease-in-out infinite alternate}
+  .xmas-crane .swing{transform-origin:75px 69px;animation:xsw 2.6s ease-in-out infinite alternate}
+  .xmas-crane .cable{transform-origin:75px 69px;animation:xcb 9s ease-in-out infinite alternate}
+  .xmas-crane .hookg{animation:xhk 9s ease-in-out infinite alternate}
+  .xmas-crane .star{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 8px rgba(243,210,122,.9));animation:xst 1.8s ease-in-out infinite alternate}
+  .xmas-crane .sparks circle{animation:xsp 2s ease-in-out infinite}
+  .xmas-crane .xl circle{animation:xbl 1.2s ease-in-out infinite}
+  @keyframes xtr{0%,8%{transform:translateX(0)}92%,100%{transform:translateX(105px)}}
+  @keyframes xcb{0%,10%{transform:scaleY(1)}45%,55%{transform:scaleY(1.35)}90%,100%{transform:scaleY(1)}}
+  @keyframes xhk{0%,10%{transform:translateY(0)}45%,55%{transform:translateY(28px)}90%,100%{transform:translateY(0)}}
+  @keyframes xsw{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+  @keyframes xst{from{transform:scale(.92) rotate(-8deg)}to{transform:scale(1.08) rotate(8deg)}}
+  @keyframes xsp{0%,100%{opacity:0}50%{opacity:1}}
+  @keyframes xbl{0%,100%{opacity:1}50%{opacity:.2}}
+  .natal .band{padding-bottom:150px}
+  .xmas-walker{position:absolute;bottom:0;left:0;width:200px;z-index:1;animation:xtrip 22s linear infinite}
+  .xmas-santa{display:block;width:200px;height:auto;animation:xflip 22s linear infinite}
+  .xmas-santa .wheel{transform-origin:46px 130px;animation:xwh 1s linear infinite}
+  .xmas-santa .bob{animation:xbb .35s ease-in-out infinite alternate}
+  .xmas-santa .legl{animation:xbb .35s ease-in-out infinite alternate}
+  .xmas-santa .legr{animation:xbb .35s ease-in-out infinite alternate-reverse}
+  .xmas-santa .g1{animation:xgf .5s ease-in-out infinite alternate}
+  .xmas-santa .g2{animation:xgf .5s .15s ease-in-out infinite alternate}
+  .xmas-santa .g3{animation:xgf .5s .3s ease-in-out infinite alternate}
+  .xmas-bubble{position:absolute;left:110px;bottom:128px;white-space:nowrap;background:#fff;color:#16232d;font-weight:800;font-size:14px;padding:7px 12px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;animation:xbub 22s linear infinite}
+  .xmas-bubble:after{content:"";position:absolute;left:30px;bottom:-7px;border:7px solid transparent;border-top-color:#fff;border-bottom:0}
+  @keyframes xtrip{0%{transform:translateX(-10px)}46%{transform:translateX(calc(100vw - 230px))}50%{transform:translateX(calc(100vw - 230px))}96%{transform:translateX(-10px)}100%{transform:translateX(-10px)}}
+  @keyframes xflip{0%,46%{transform:scaleX(1)}48%,96%{transform:scaleX(-1)}98%,100%{transform:scaleX(1)}}
+  @keyframes xbub{0%,14%{opacity:0;transform:scale(.6)}16%,30%{opacity:1;transform:scale(1)}32%,64%{opacity:0;transform:scale(.6)}66%,80%{opacity:1;transform:scale(1)}82%,100%{opacity:0;transform:scale(.6)}}
+  @keyframes xwh{to{transform:rotate(360deg)}}
+  @keyframes xbb{from{transform:translateY(0)}to{transform:translateY(-3px)}}
+  @keyframes xgf{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+  @media (max-width:900px){.xmas-crane{top:auto;bottom:0;height:190px;right:4px}.natal .hero{padding-bottom:210px}.natal .band{padding-bottom:120px}.xmas-walker,.xmas-santa{width:150px}.xmas-bubble{left:70px;bottom:98px;font-size:13px}
+    @keyframes xtrip{0%{transform:translateX(-10px)}46%{transform:translateX(calc(100vw - 160px))}50%{transform:translateX(calc(100vw - 160px))}96%{transform:translateX(-10px)}100%{transform:translateX(-10px)}}}
+  @media (prefers-reduced-motion:reduce){.xmas-crane *,.xmas-walker,.xmas-walker *{animation:none!important}.xmas-bubble{opacity:1}}
 
   .xmas-bar{display:none}
   .natal .xmas-bar{display:block;background:linear-gradient(90deg,#005578,#0073a0 50%,#005578);color:#fff;text-align:center;font-size:14px;font-weight:600;letter-spacing:.02em;padding:9px 16px;position:relative;z-index:51}
