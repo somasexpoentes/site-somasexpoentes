@@ -139,6 +139,13 @@
   .ba-tag.l{left:12px}.ba-tag.r{right:12px}
   .ba-box input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
   .ba-hint{display:block;margin-top:8px;color:var(--ink-2)}
+  .faq{display:grid;gap:12px;max-width:860px}
+  .faq-item{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--radius);background:#fff;padding:0}
+  .faq-item summary{list-style:none;padding:18px 52px 18px 22px;font-size:17px;letter-spacing:0;text-transform:none;color:var(--ink);position:relative}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:var(--brand)}
+  .faq-item[open] summary:after{content:"–"}
+  .faq-item p{padding:0 22px 20px;color:var(--ink-2);margin:0}
   .qform{margin-top:44px;background:var(--bg-2);border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:var(--radius);padding:32px}
   .qhead h3{font-size:23px;margin-bottom:6px}
   .qhead p{color:var(--ink-2);margin-bottom:20px;max-width:760px}
@@ -202,6 +209,9 @@
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"GeneralContractor","name":"Somas & Expoentes, Construção e Engenharia Unipessoal, Lda.","telephone":"+351919894495","email":"somasexpoentes@gmail.com","url":"https://www.somasexpoentes.pt","logo":"https://www.somasexpoentes.pt/img/logo.png","taxID":"517124246","address":{"@type":"PostalAddress","streetAddress":"Rua da Lagoa, n.º 122, Sala A","postalCode":"4485-378","addressLocality":"Macieira da Maia, Vila do Conde","addressCountry":"PT"},"areaServed":"Vila do Conde"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you provide free quotes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Quotes are free and with no obligation. You can request one through the form on this website, via WhatsApp or by phone and, whenever necessary, we visit the site to assess the work."}}, {"@type": "Question", "name": "Do you handle the planning permission with the local council?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We handle the whole licensing or prior notification process with the local council (Câmara Municipal), working together with the designer."}}, {"@type": "Question", "name": "How long does an apartment renovation take?", "acceptedAnswer": {"@type": "Answer", "text": "The timeframe depends on the complexity of the work. Once we have assessed the project, the quote states the expected completion time."}}, {"@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We are based in Macieira da Maia, Vila do Conde, and work mainly in Vila do Conde, Póvoa de Varzim, Maia, Trofa and the rest of the Porto Metropolitan Area."}}, {"@type": "Question", "name": "Do you guarantee your work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our work carries the warranty required by law for buildings: 10 years for structural defects and 5 years for other building elements. We hold contractor licence 105672-PUB for public and private works."}}]}
 </script>
 </head>
 <body>
@@ -515,6 +525,20 @@
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Questions</span>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details class="faq-item"><summary>Do you provide free quotes?</summary><p>Yes. Quotes are free and with no obligation. You can request one through the form on this website, via WhatsApp or by phone and, whenever necessary, we visit the site to assess the work.</p></details>
+      <details class="faq-item"><summary>Do you handle the planning permission with the local council?</summary><p>Yes. We handle the whole licensing or prior notification process with the local council (Câmara Municipal), working together with the designer.</p></details>
+      <details class="faq-item"><summary>How long does an apartment renovation take?</summary><p>The timeframe depends on the complexity of the work. Once we have assessed the project, the quote states the expected completion time.</p></details>
+      <details class="faq-item"><summary>Which areas do you cover?</summary><p>We are based in Macieira da Maia, Vila do Conde, and work mainly in Vila do Conde, Póvoa de Varzim, Maia, Trofa and the rest of the Porto Metropolitan Area.</p></details>
+      <details class="faq-item"><summary>Do you guarantee your work?</summary><p>Yes. Our work carries the warranty required by law for buildings: 10 years for structural defects and 5 years for other building elements. We hold contractor licence 105672-PUB for public and private works.</p></details>
+    </div>
+  </div>
+</section>
+
 <div class="band">
   <div class="wrap">
     <h2>Planning a project?<br><span style="color:#5cc3ea">Let's talk.</span></h2>
@@ -590,7 +614,7 @@
       </div>
       <div>
         <h4>Navigation</h4>
-        <ul><li><a href="#servicos">Services</a></li><li><a href="#obras">Current projects</a></li><li><a href="#portefolio">Portfolio</a></li><li><a href="#contactos">Contact</a></li></ul>
+        <ul><li><a href="#servicos">Services</a></li><li><a href="#obras">Current projects</a></li><li><a href="#portefolio">Portfolio</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contactos">Contact</a></li></ul>
       </div>
       <div>
         <h4>Contact</h4>

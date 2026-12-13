@@ -139,6 +139,13 @@
   .ba-tag.l{left:12px}.ba-tag.r{right:12px}
   .ba-box input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
   .ba-hint{display:block;margin-top:8px;color:var(--ink-2)}
+  .faq{display:grid;gap:12px;max-width:860px}
+  .faq-item{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--radius);background:#fff;padding:0}
+  .faq-item summary{list-style:none;padding:18px 52px 18px 22px;font-size:17px;letter-spacing:0;text-transform:none;color:var(--ink);position:relative}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:var(--brand)}
+  .faq-item[open] summary:after{content:"–"}
+  .faq-item p{padding:0 22px 20px;color:var(--ink-2);margin:0}
   .qform{margin-top:44px;background:var(--bg-2);border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:var(--radius);padding:32px}
   .qhead h3{font-size:23px;margin-bottom:6px}
   .qhead p{color:var(--ink-2);margin-bottom:20px;max-width:760px}
@@ -202,6 +209,9 @@
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"GeneralContractor","name":"Somas & Expoentes, Construção e Engenharia Unipessoal, Lda.","telephone":"+351919894495","email":"somasexpoentes@gmail.com","url":"https://www.somasexpoentes.pt","logo":"https://www.somasexpoentes.pt/img/logo.png","taxID":"517124246","address":{"@type":"PostalAddress","streetAddress":"Rua da Lagoa, n.º 122, Sala A","postalCode":"4485-378","addressLocality":"Macieira da Maia, Vila do Conde","addressCountry":"PT"},"areaServed":"Vila do Conde"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Fazem orçamentos gratuitos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O orçamento é gratuito e sem compromisso. Pode pedi-lo pelo formulário do site, por WhatsApp ou por telefone e, sempre que necessário, fazemos uma visita ao local para avaliar a obra."}}, {"@type": "Question", "name": "Tratam do licenciamento na Câmara?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Acompanhamos todo o processo de licenciamento ou comunicação prévia junto da Câmara Municipal, em articulação com o projetista."}}, {"@type": "Question", "name": "Quanto tempo demora uma remodelação de apartamento?", "acceptedAnswer": {"@type": "Answer", "text": "O prazo varia conforme a complexidade da intervenção. Depois de avaliarmos a obra, indicamos no orçamento o prazo previsto para a execução."}}, {"@type": "Question", "name": "Em que zonas trabalham?", "acceptedAnswer": {"@type": "Answer", "text": "Estamos sediados em Macieira da Maia, Vila do Conde, e trabalhamos sobretudo em Vila do Conde, Póvoa de Varzim, Maia, Trofa e na restante Área Metropolitana do Porto."}}, {"@type": "Question", "name": "Dão garantia das obras?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. As nossas obras têm a garantia prevista na lei para imóveis: 10 anos para defeitos estruturais e 5 anos para os restantes elementos construtivos. Somos uma empresa com alvará 105672-PUB, para obras públicas e particulares."}}]}
 </script>
 </head>
 <body>
@@ -515,6 +525,20 @@
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details class="faq-item"><summary>Fazem orçamentos gratuitos?</summary><p>Sim. O orçamento é gratuito e sem compromisso. Pode pedi-lo pelo formulário do site, por WhatsApp ou por telefone e, sempre que necessário, fazemos uma visita ao local para avaliar a obra.</p></details>
+      <details class="faq-item"><summary>Tratam do licenciamento na Câmara?</summary><p>Sim. Acompanhamos todo o processo de licenciamento ou comunicação prévia junto da Câmara Municipal, em articulação com o projetista.</p></details>
+      <details class="faq-item"><summary>Quanto tempo demora uma remodelação de apartamento?</summary><p>O prazo varia conforme a complexidade da intervenção. Depois de avaliarmos a obra, indicamos no orçamento o prazo previsto para a execução.</p></details>
+      <details class="faq-item"><summary>Em que zonas trabalham?</summary><p>Estamos sediados em Macieira da Maia, Vila do Conde, e trabalhamos sobretudo em Vila do Conde, Póvoa de Varzim, Maia, Trofa e na restante Área Metropolitana do Porto.</p></details>
+      <details class="faq-item"><summary>Dão garantia das obras?</summary><p>Sim. As nossas obras têm a garantia prevista na lei para imóveis: 10 anos para defeitos estruturais e 5 anos para os restantes elementos construtivos. Somos uma empresa com alvará 105672-PUB, para obras públicas e particulares.</p></details>
+    </div>
+  </div>
+</section>
+
 <div class="band">
   <div class="wrap">
     <h2>Tem uma obra em mente?<br><span style="color:#5cc3ea">Fale connosco.</span></h2>
@@ -590,7 +614,7 @@
       </div>
       <div>
         <h4>Navegação</h4>
-        <ul><li><a href="#servicos">Serviços</a></li><li><a href="#obras">Obras em curso</a></li><li><a href="#portefolio">Portefólio</a></li><li><a href="#contactos">Contactos</a></li></ul>
+        <ul><li><a href="#servicos">Serviços</a></li><li><a href="#obras">Obras em curso</a></li><li><a href="#portefolio">Portefólio</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#contactos">Contactos</a></li></ul>
       </div>
       <div>
         <h4>Contactos</h4>
