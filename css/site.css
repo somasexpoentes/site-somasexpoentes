@@ -235,6 +235,20 @@
   @keyframes xst{from{transform:scale(.92) rotate(-8deg)}to{transform:scale(1.08) rotate(8deg)}}
   @keyframes xsp{0%,100%{opacity:0}50%{opacity:1}}
   @keyframes xbl{0%,100%{opacity:1}50%{opacity:.2}}
+  .menu a{white-space:nowrap}
+  @media (max-width:1200px) and (min-width:901px){.menu{gap:16px}.menu a{font-size:13px;letter-spacing:.04em}.menu .cta-nav{padding:8px 12px}}
+  @media (max-width:1020px) and (min-width:901px){.brand img{height:40px}.menu{gap:12px}.menu a{font-size:12.5px;letter-spacing:.02em}.lang{gap:3px}}
+  .natal .brand{position:relative;display:inline-block}
+  .xmas-gifts{position:absolute;right:100%;bottom:2px;margin-right:12px;height:36px;width:62px}
+  .xmas-gifts g{transform-box:fill-box;transform-origin:50% 100%}
+  .xmas-gifts .xg1{animation:xgw 2.4s ease-in-out infinite}
+  .xmas-gifts .xg2{animation:xgw 2.4s .4s ease-in-out infinite}
+  .xmas-gifts .xg3{animation:xgw 2.4s .8s ease-in-out infinite}
+  @keyframes xgw{0%,70%,100%{transform:rotate(0) translateY(0)}78%{transform:rotate(-6deg) translateY(-3px)}86%{transform:rotate(5deg)}}
+  @media (max-width:1259px){.xmas-gifts{display:none}}
+  @media (max-width:900px){.xmas-gifts{display:block;position:absolute;right:auto;left:100%;margin:0 0 0 10px;height:30px;width:52px}}
+  @media (max-width:360px){.xmas-gifts{display:none}}
+  @media (prefers-reduced-motion:reduce){.xmas-gifts g{animation:none!important}}
   .natal .band{padding-bottom:232px}
   .xmas-walker{position:absolute;bottom:0;left:0;width:370px;z-index:1;animation:xtrip 24s linear infinite}
   .xmas-santa{display:block;width:370px;height:auto;overflow:visible;animation:xflip 24s linear infinite}
