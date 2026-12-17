@@ -47,7 +47,8 @@
   section.alt{background:var(--bg-2)}
   .eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
   h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;text-transform:uppercase}
-  .intro{color:var(--ink-2);max-width:740px;margin-bottom:46px}
+  .intro{color:var(--ink-2);max-width:none;margin-bottom:46px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  @media (max-width:700px){.intro{text-align:left}}
 
   .about{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:0;align-items:stretch}
   .about>.about-logo{grid-column:1/-1}
